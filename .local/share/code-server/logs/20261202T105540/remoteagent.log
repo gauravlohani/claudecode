@@ -12,3 +12,12 @@
 2026-12-02 11:56:22.978 [info] [172.16.11.65][96eed756][ManagementConnection] New connection established.
 2026-12-02 11:56:28.861 [info] [172.16.11.65][6612bbe1][ExtensionHostConnection] New connection established.
 2026-12-02 11:56:28.886 [info] [172.16.11.65][6612bbe1][ExtensionHostConnection] <8705> Launched Extension Host Process.
+2026-12-02 12:04:18.268 [info] [172.16.11.65][96eed756][ManagementConnection] The client has reconnected.
+2026-12-02 12:04:18.614 [info] [172.16.11.65][6612bbe1][ExtensionHostConnection] The client has reconnected.
+2026-12-02 12:08:16.435 [info] [172.16.11.65][6612bbe1][ExtensionHostConnection] The client has reconnected.
+2026-12-02 12:08:45.847 [info] [172.16.11.65][6612bbe1][ExtensionHostConnection] The client has reconnected.
+2026-12-02 12:38:48.106 [info] [172.16.11.65][96eed756][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-12-02 12:38:48.318 [info] [172.16.11.65][6612bbe1][ExtensionHostConnection] <8705> Extension Host Process exited with code: 0, signal: null.
+2026-12-02 12:39:02.824 [info] [172.16.11.65][aeaa0e87][ManagementConnection] New connection established.
+2026-12-02 12:39:08.487 [info] [172.16.11.65][5877b2a3][ExtensionHostConnection] New connection established.
+2026-12-02 12:39:08.514 [info] [172.16.11.65][5877b2a3][ExtensionHostConnection] <12384> Launched Extension Host Process.

@@ -37,3 +37,17 @@
 2026-12-02 11:57:20.327 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2027
 2026-12-02 11:57:21.053 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2027
 2026-12-02 11:59:24.870 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2027
+2026-12-02 12:02:08.565 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2029
+2026-12-02 12:05:47.042 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onLanguage:json'
+2026-12-02 12:11:01.464 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-12-02 12:38:48.181 [info] Extension host terminating: received terminate message from renderer
+2026-12-02 12:38:48.181 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/-6db05003/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2026-12-02 12:38:48.249 [error] [vscode.json-language-features] provider FAILED
+2026-12-02 12:38:48.254 [error] Error: Channel has been closed
+	at n (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:119:2816)
+	at Object.error (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:119:3250)
+	at T.error (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/json-language-features/client/dist/node/jsonClientMain.js:2:44894)
+	at T.handleFailedRequest (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/json-language-features/client/dist/node/jsonClientMain.js:2:69107)
+	at /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/json-language-features/client/dist/node/jsonClientMain.js:2:467470
+	at async EA.provideColors (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:140:151734)
+2026-12-02 12:38:48.265 [info] Extension host with pid 8705 exiting with code 0

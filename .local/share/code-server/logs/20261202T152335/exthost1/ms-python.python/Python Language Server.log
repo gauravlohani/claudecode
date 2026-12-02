@@ -1,0 +1,16 @@
+2026-12-02 17:04:06.409 [info] semantic_tokens_range file:///voc/work/py3.13-exercises-and-project/Build%20a%20Multi-Shift%20Quality%20Monitoring%20System%20with%20Claude%20Orchestration/04-fork-scratchpad/solution/shift_monitor/recovery.py 0:0-29:0
+2026-12-02 17:04:06.413 [info] semantic_tokens_full file:///voc/work/py3.13-exercises-and-project/Build%20a%20Multi-Shift%20Quality%20Monitoring%20System%20with%20Claude%20Orchestration/04-fork-scratchpad/solution/shift_monitor/recovery.py 
+2026-12-02 17:04:06.452 [info] [Debug - 5:04:06 PM] no definitions found for name "module manifest" of type 'module' (14:6)
+2026-12-02 17:04:06.453 [info] [Debug - 5:04:06 PM] no definitions found for name "module ManifestState" of type 'module' (14:22)
+2026-12-02 17:04:06.458 [info] [Debug - 5:04:06 PM] no definitions found for name "ManifestState" of type 'statement' (21:18)
+2026-12-02 17:04:06.462 [info] [Debug - 5:04:06 PM] no definitions found for name "module manifest" of type 'module' (14:6)
+2026-12-02 17:04:06.468 [info] [Debug - 5:04:06 PM] no definitions found for name "module ManifestState" of type 'module' (14:22)
+2026-12-02 17:04:06.473 [info] [Debug - 5:04:06 PM] no definitions found for name "ManifestState" of type 'statement' (21:18)
+2026-12-02 17:04:09.368 [info] [Debug - 5:04:09 PM] no definitions found for name "steps" of type 'statement' (22:17)
+2026-12-02 17:04:09.368 [info] [Debug - 5:04:09 PM] no definitions found for name "complete" of type 'statement' (24:13)
+2026-12-02 17:04:09.373 [info] [Debug - 5:04:09 PM] no definitions found for name "steps" of type 'statement' (26:22)
+2026-12-02 17:04:09.379 [info] [Debug - 5:04:09 PM] no definitions found for name "ts" of type 'statement' (27:23)
+2026-12-02 17:04:09.409 [info] [Debug - 5:04:09 PM] no definitions found for name "steps" of type 'statement' (22:17)
+2026-12-02 17:04:09.409 [info] [Debug - 5:04:09 PM] no definitions found for name "complete" of type 'statement' (24:13)
+2026-12-02 17:04:09.414 [info] [Debug - 5:04:09 PM] no definitions found for name "steps" of type 'statement' (26:22)
+2026-12-02 17:04:09.418 [info] [Debug - 5:04:09 PM] no definitions found for name "ts" of type 'statement' (27:23)

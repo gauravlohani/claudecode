@@ -1,0 +1,19 @@
+2026-12-02 15:23:35.515 [info] 
+
+
+
+
+2026-12-02 15:23:35.515 [info] Extension host agent started.
+2026-12-02 15:23:52.355 [info] [172.16.8.1][df928cfa][ManagementConnection] New connection established.
+2026-12-02 15:23:57.904 [info] [172.16.8.1][92da0130][ExtensionHostConnection] New connection established.
+2026-12-02 15:23:57.923 [info] [172.16.8.1][92da0130][ExtensionHostConnection] <72> Launched Extension Host Process.
+2026-12-02 16:05:28.302 [info] [172.16.8.1][df928cfa][ManagementConnection] The client has reconnected.
+2026-12-02 16:10:39.239 [info] [172.16.8.1][92da0130][ExtensionHostConnection] The client has reconnected.
+2026-12-02 16:54:03.058 [info] [172.16.8.1][df928cfa][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-12-02 16:55:30.947 [info] [172.16.8.1][df928cfa][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2026-12-02 16:55:30.949 [info] [172.16.8.1][df928cfa][ManagementConnection] The client has reconnected.
+2026-12-02 16:55:31.326 [info] [172.16.8.1][92da0130][ExtensionHostConnection] The client has reconnected.
+2026-12-02 17:02:49.003 [info] [172.16.8.1][df928cfa][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-12-02 17:03:35.641 [info] [172.16.8.1][df928cfa][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2026-12-02 17:03:35.642 [info] [172.16.8.1][df928cfa][ManagementConnection] The client has reconnected.
+2026-12-02 17:03:36.519 [info] [172.16.8.1][92da0130][ExtensionHostConnection] The client has reconnected.

@@ -1,0 +1,3 @@
+(.venv) labsuser@vscode:~/py3.13-exercises-and-project/Configure Claude Code for a Multi-Surface Monorepo Team/04-plan-mode-and-explore-decision-doc/solution$ python -m ecommerce_team_config .
+OK
+(.venv) labsuser@vscode:~/py3.13-exercises-and-project/Configure Claude Code for a Multi-Surface Monorepo Team/04-plan-mode-and-explore-decision-doc/solution$ cd tests/

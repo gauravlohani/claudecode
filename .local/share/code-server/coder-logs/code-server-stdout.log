@@ -41,3 +41,38 @@
 [11:56:22] [172.16.11.65][96eed756][ManagementConnection] New connection established.
 [11:56:28] [172.16.11.65][6612bbe1][ExtensionHostConnection] New connection established.
 [11:56:28] [172.16.11.65][6612bbe1][ExtensionHostConnection] <8705> Launched Extension Host Process.
+[12:04:18] [172.16.11.65][96eed756][ManagementConnection] The client has reconnected.
+[12:04:18] [172.16.11.65][6612bbe1][ExtensionHostConnection] The client has reconnected.
+[12:08:16] [172.16.11.65][6612bbe1][ExtensionHostConnection] The client has reconnected.
+[12:08:45] [172.16.11.65][6612bbe1][ExtensionHostConnection] The client has reconnected.
+[12:38:48] [172.16.11.65][96eed756][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[12:38:48] [172.16.11.65][6612bbe1][ExtensionHostConnection] <8705> Extension Host Process exited with code: 0, signal: null.
+[12:39:02] [172.16.11.65][aeaa0e87][ManagementConnection] New connection established.
+[12:39:08] [172.16.11.65][5877b2a3][ExtensionHostConnection] New connection established.
+[12:39:08] [172.16.11.65][5877b2a3][ExtensionHostConnection] <12384> Launched Extension Host Process.
+[2026-12-02T15:23:34.380Z] info  code-server 4.103.2 54b33a75e0b4593b77f9a217323c4b27a42f4073
+[2026-12-02T15:23:34.382Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2026-12-02T15:23:34.428Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2026-12-02T15:23:34.428Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2026-12-02T15:23:34.428Z] info    - Authentication is disabled
+[2026-12-02T15:23:34.429Z] info    - Not serving HTTPS
+[2026-12-02T15:23:34.429Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[15:23:35] 
+
+
+
+
+[15:23:35] Extension host agent started.
+[15:23:52] [172.16.8.1][df928cfa][ManagementConnection] New connection established.
+[15:23:57] [172.16.8.1][92da0130][ExtensionHostConnection] New connection established.
+[15:23:57] [172.16.8.1][92da0130][ExtensionHostConnection] <72> Launched Extension Host Process.
+[16:05:28] [172.16.8.1][df928cfa][ManagementConnection] The client has reconnected.
+[16:10:39] [172.16.8.1][92da0130][ExtensionHostConnection] The client has reconnected.
+[16:54:03] [172.16.8.1][df928cfa][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[16:55:30] [172.16.8.1][df928cfa][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+[16:55:30] [172.16.8.1][df928cfa][ManagementConnection] The client has reconnected.
+[16:55:31] [172.16.8.1][92da0130][ExtensionHostConnection] The client has reconnected.
+[17:02:49] [172.16.8.1][df928cfa][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[17:03:35] [172.16.8.1][df928cfa][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+[17:03:35] [172.16.8.1][df928cfa][ManagementConnection] The client has reconnected.
+[17:03:36] [172.16.8.1][92da0130][ExtensionHostConnection] The client has reconnected.

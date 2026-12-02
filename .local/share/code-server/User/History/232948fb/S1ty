@@ -1,0 +1,36 @@
+(py313-venv) labsuser@vscode:~/py3.13-exercises-and-project/Build a Claims Intake Agent with a stop_reason-Driven Loop/exercises/03-dynamic-decomposition/solution$ pytest tests/ -v
+============================================== test session starts ==============================================
+platform linux -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0
+rootdir: /voc/work/py3.13-exercises-and-project/Build a Claims Intake Agent with a stop_reason-Driven Loop/exercises/03-dynamic-decomposition/solution
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collected 30 items                                                                                              
+
+tests/test_antipatterns.py ....                                                                           [ 13%]
+tests/test_fixtures.py ........                                                                           [ 40%]
+tests/test_loop.py .....                                                                                  [ 56%]
+tests/test_run_backstop.py .                                                                              [ 60%]
+tests/test_tools.py ............                                                                          [100%]
+
+============================================== 30 passed in 1.72s ===============================================
+(py313-venv) labsuser@vscode:~/py3.13-exercises-and-project/Build a Claims Intake Agent with a stop_reason-Driven Loop/exercises/03-dynamic-decomposition/solution$ python -m claims_intake.run --all
+run_dir: /voc/work/py3.13-exercises-and-project/Build a Claims Intake Agent with a stop_reason-Driven Loop/exercises/03-dynamic-decomposition/solution/runs/20261202_125910
+[claim_01_kitchen_fire] policy=POL-1001 expected=routed
+  → outcome=escalated turns=2 clarifications=0 tokens=6267/440 est=$0.0085
+[claim_02_stolen_bike] policy=POL-1007 expected=routed
+  → outcome=routed turns=5 clarifications=0 tokens=17000/781 est=$0.0209
+[claim_03_water_damage] policy=POL-1004 expected=routed
+  → outcome=escalated turns=2 clarifications=0 tokens=5731/212 est=$0.0068
+[claim_04_neighbor_injury] policy=POL-1002 expected=routed
+  → outcome=routed turns=5 clarifications=0 tokens=17690/908 est=$0.0222
+[claim_05_auto_collision] policy=POL-1003 expected=routed
+  → outcome=routed turns=4 clarifications=0 tokens=15464/1018 est=$0.0206
+[claim_06_low_confidence_escalation] policy=POL-1008 expected=escalated
+  → outcome=escalated turns=3 clarifications=0 tokens=9364/583 est=$0.0123
+[claim_07_tree_falls_on_car] policy=POL-1005 expected=routed
+  → outcome=routed turns=5 clarifications=0 tokens=18456/999 est=$0.0235
+[claim_08_minor_porch_damage] policy=POL-1006 expected=routed
+  → outcome=escalated turns=3 clarifications=0 tokens=10332/776 est=$0.0142
+summary: /voc/work/py3.13-exercises-and-project/Build a Claims Intake Agent with a stop_reason-Driven Loop/exercises/03-dynamic-decomposition/solution/runs/20261202_125910/summary.md
+total estimated cost: $0.1289
+(py313-venv) labsuser@vscode:~/py3.13-exercises-and-project/Build a Claims Intake Agent with a stop_reason-Driven Loop/exercises/03-dynamic-decomposition/solution$ 
