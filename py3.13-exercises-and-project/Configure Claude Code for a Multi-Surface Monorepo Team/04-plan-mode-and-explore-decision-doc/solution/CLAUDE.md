@@ -7,7 +7,7 @@ This file is the **project-level** entry point for the e-commerce monorepo. Ever
 Claude Code resolves configuration in a hierarchy:
 
 | Scope | Path | Purpose |
-|-------|------|---------|
+|-------|------|------- --|
 | **Project-level** | `./CLAUDE.md`, `.claude/standards/`, `.claude/rules/` | Conventions for *this* repo. Lives in git. Shared with the whole team. |
 | **User-level** | `~/.claude/CLAUDE.md`, `~/.claude/commands/`, `~/.claude/skills/` | Personal preferences. **Not shared via version control** — they stay on your laptop and never reach teammates. |
 | **Directory-level** | `path/CLAUDE.md` inside a subdir | Conventions narrower than the whole repo. We prefer `.claude/rules/` with glob `paths:` instead, so cross-cutting conventions (e.g. test files everywhere) work cleanly. |
