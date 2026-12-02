@@ -1,0 +1,148 @@
+2026-12-02 05:28:34.465 [info] [main] Log level: Info
+2026-12-02 05:28:34.466 [info] [main] Validating found git in: "git"
+2026-12-02 05:28:34.471 [info] [main] Using git "2.25.1" from "git"
+2026-12-02 05:28:34.476 [info] [Model][doInitialScan] Initial repository scan started
+2026-12-02 05:28:34.481 [info] > git rev-parse --show-toplevel [19ms]
+2026-12-02 05:28:34.486 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:28:34.491 [info] > git rev-parse --show-toplevel [20ms]
+2026-12-02 05:28:34.497 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:28:34.503 [info] > git rev-parse --show-toplevel [18ms]
+2026-12-02 05:28:34.508 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:28:34.514 [info] > git rev-parse --show-toplevel [17ms]
+2026-12-02 05:28:34.519 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:28:34.524 [info] > git rev-parse --show-toplevel [20ms]
+2026-12-02 05:28:34.529 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:28:34.534 [info] > git rev-parse --show-toplevel [17ms]
+2026-12-02 05:28:34.539 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:28:34.543 [info] > git rev-parse --show-toplevel [18ms]
+2026-12-02 05:28:34.548 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:28:34.573 [info] > git rev-parse --show-toplevel [137ms]
+2026-12-02 05:28:34.577 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:28:34.583 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-12-02 05:28:34.641 [info] > git rev-parse --show-toplevel [13ms]
+2026-12-02 05:28:34.646 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:28:35.151 [info] > git rev-parse --show-toplevel [10ms]
+2026-12-02 05:28:35.152 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:28:38.961 [info] > git rev-parse --show-toplevel [11ms]
+2026-12-02 05:28:38.967 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:28:39.173 [info] > git rev-parse --show-toplevel [8ms]
+2026-12-02 05:28:39.173 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:32:23.697 [info] > git rev-parse --show-toplevel [52ms]
+2026-12-02 05:32:23.796 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [62ms]
+2026-12-02 05:32:23.813 [info] [Model][openRepository] Opened repository (path): /voc/work/py3.10-exercises/cd14715-claude-code-classroom
+2026-12-02 05:32:23.813 [info] [Model][openRepository] Opened repository (real path): /voc/work/py3.10-exercises/cd14715-claude-code-classroom
+2026-12-02 05:32:23.818 [info] [Model][openRepository] Opened repository (kind): repository
+2026-12-02 05:32:23.996 [info] > git config --get commit.template [89ms]
+2026-12-02 05:32:24.089 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/CD15315-v2 refs/remotes/CD15315-v2 [225ms]
+2026-12-02 05:32:24.278 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [140ms]
+2026-12-02 05:32:24.772 [info] > git check-ignore -v -z --stdin [75ms]
+2026-12-02 05:32:25.177 [info] > git ls-files --stage -- lesson-00-warm-up/exercise/starter/src/hello-agent.ts [43ms]
+2026-12-02 05:32:25.206 [info] > git show --textconv :lesson-00-warm-up/exercise/starter/src/hello-agent.ts [131ms]
+2026-12-02 05:32:25.256 [info] > git cat-file -s aeaf3bb9bfeb3e610ef9ebbbe84c66e47417b153 [56ms]
+2026-12-02 05:32:25.533 [info] > git status -z -uall [1418ms]
+2026-12-02 05:32:25.608 [info] > git config --get commit.template [25ms]
+2026-12-02 05:32:25.633 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/CD15315-v2 refs/remotes/CD15315-v2 [67ms]
+2026-12-02 05:32:25.694 [info] > git config --get --local branch.CD15315-v2.vscode-merge-base [48ms]
+2026-12-02 05:32:25.713 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/CD15315-v2 refs/remotes/CD15315-v2 [111ms]
+2026-12-02 05:32:25.750 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/CD15315-v2 refs/remotes/origin/CD15315-v2 [38ms]
+2026-12-02 05:32:25.797 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [52ms]
+2026-12-02 05:32:25.810 [info] > git merge-base refs/heads/CD15315-v2 refs/remotes/origin/CD15315-v2 [37ms]
+2026-12-02 05:32:25.883 [info] > git status -z -uall [153ms]
+2026-12-02 05:32:25.910 [info] > git diff --name-status -z --diff-filter=ADMR 086f1cbec6bf0c3d378a8128933f3d3abb32f416...refs/remotes/origin/CD15315-v2 [78ms]
+2026-12-02 05:32:25.945 [info] > git merge-base refs/heads/CD15315-v2 refs/remotes/origin/CD15315-v2 [40ms]
+2026-12-02 05:32:26.027 [info] > git diff --name-status -z --diff-filter=ADMR 086f1cbec6bf0c3d378a8128933f3d3abb32f416...refs/remotes/origin/CD15315-v2 [68ms]
+2026-12-02 05:36:45.610 [info] > git blame --root --incremental 086f1cbec6bf0c3d378a8128933f3d3abb32f416 -- lesson-00-warm-up/exercise/starter/src/hello-agent.ts [90ms]
+2026-12-02 05:37:47.955 [info] > git config --get commit.template [29ms]
+2026-12-02 05:37:48.022 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/CD15315-v2 refs/remotes/CD15315-v2 [121ms]
+2026-12-02 05:37:48.125 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [63ms]
+2026-12-02 05:37:48.245 [info] > git status -z -uall [201ms]
+2026-12-02 05:37:48.274 [info] > git ls-files --stage -- lesson-00-warm-up/exercise/starter/src/hello-agent.ts [30ms]
+2026-12-02 05:37:48.340 [info] > git cat-file -s aeaf3bb9bfeb3e610ef9ebbbe84c66e47417b153 [45ms]
+2026-12-02 05:37:48.707 [info] > git show --textconv :lesson-00-warm-up/exercise/starter/src/hello-agent.ts [36ms]
+2026-12-02 05:37:52.986 [info] > git rev-parse --show-toplevel [20ms]
+2026-12-02 05:37:53.043 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [39ms]
+2026-12-02 05:37:53.046 [info] [Model][openRepository] Opened repository (path): /voc/work/.claude/plugins/marketplaces/anthropics-claude-plugins-official
+2026-12-02 05:37:53.048 [info] [Model][openRepository] Opened repository (real path): /voc/work/.claude/plugins/marketplaces/anthropics-claude-plugins-official
+2026-12-02 05:37:53.053 [info] [Model][openRepository] Opened repository (kind): repository
+2026-12-02 05:37:53.143 [info] > git config --get commit.template [37ms]
+2026-12-02 05:37:53.174 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [88ms]
+2026-12-02 05:37:53.190 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/voc/work/.claude/plugins/marketplaces/anthropics-claude-plugins-official/.git/refs/remotes/origin/main'
+2026-12-02 05:37:53.220 [info] > git rev-parse refs/remotes/origin/main [30ms]
+2026-12-02 05:37:53.298 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [43ms]
+2026-12-02 05:37:53.616 [info] > git status -z -uall [378ms]
+2026-12-02 05:37:53.716 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [60ms]
+2026-12-02 05:37:53.733 [info] > git config --get commit.template [52ms]
+2026-12-02 05:37:53.879 [info] > git config --get --local branch.main.vscode-merge-base [146ms]
+2026-12-02 05:37:53.880 [warning] [Git][config] git config failed: Failed to execute git
+2026-12-02 05:37:53.911 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [197ms]
+2026-12-02 05:37:53.966 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/voc/work/.claude/plugins/marketplaces/anthropics-claude-plugins-official/.git/refs/remotes/origin/main'
+2026-12-02 05:37:53.985 [info] > git check-ignore -v -z --stdin [42ms]
+2026-12-02 05:37:53.989 [info] > git rev-parse refs/remotes/origin/main [23ms]
+2026-12-02 05:37:54.031 [info] > git reflog main --grep-reflog=branch: Created from *. [120ms]
+2026-12-02 05:37:54.080 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [52ms]
+2026-12-02 05:37:54.087 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [34ms]
+2026-12-02 05:37:54.130 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [27ms]
+2026-12-02 05:37:54.231 [info] > git config --add --local branch.main.vscode-merge-base origin/main [86ms]
+2026-12-02 05:37:54.263 [info] > git status -z -uall [254ms] (cancelled)
+2026-12-02 05:37:54.289 [info] > git config --get commit.template [26ms]
+2026-12-02 05:37:54.327 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [40ms]
+2026-12-02 05:37:54.344 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/voc/work/.claude/plugins/marketplaces/anthropics-claude-plugins-official/.git/refs/remotes/origin/main'
+2026-12-02 05:37:54.374 [info] > git rev-parse refs/remotes/origin/main [30ms]
+2026-12-02 05:37:54.443 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [37ms]
+2026-12-02 05:37:54.519 [info] > git status -z -uall [130ms]
+2026-12-02 05:37:54.582 [info] > git merge-base refs/heads/main refs/remotes/origin/main [36ms]
+2026-12-02 05:37:54.601 [info] > git merge-base refs/heads/main refs/remotes/origin/main [40ms]
+2026-12-02 05:37:54.759 [info] > git diff --name-status -z --diff-filter=ADMR 9555ab2ea7f859f614e6302923fc9a4b559c3f99...refs/remotes/origin/main [144ms]
+2026-12-02 05:37:54.760 [info] > git diff --name-status -z --diff-filter=ADMR 9555ab2ea7f859f614e6302923fc9a4b559c3f99...refs/remotes/origin/main [161ms]
+2026-12-02 05:38:18.519 [warning] [Git][getHEAD] Failed to parse HEAD file: ENOENT: no such file or directory, open '/voc/work/.claude/plugins/marketplaces/anthropics-claude-plugins-official/.git/HEAD'
+2026-12-02 05:38:18.534 [warning] [Git][getRemotes] Error: ENOENT: no such file or directory, open '/voc/work/.claude/plugins/marketplaces/anthropics-claude-plugins-official/.git/config'
+2026-12-02 05:38:18.549 [info] > git symbolic-ref --short HEAD [31ms]
+2026-12-02 05:38:18.549 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:38:18.570 [info] > git config --get commit.template [22ms]
+2026-12-02 05:38:18.570 [info] > git remote --verbose [36ms]
+2026-12-02 05:38:18.575 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:38:18.596 [warning] [Git][getHEAD] Failed to parse HEAD file: ENOENT: no such file or directory, open '/voc/work/.claude/plugins/marketplaces/anthropics-claude-plugins-official/.git/HEAD'
+2026-12-02 05:38:18.610 [warning] [Git][getRemotes] Error: ENOENT: no such file or directory, open '/voc/work/.claude/plugins/marketplaces/anthropics-claude-plugins-official/.git/config'
+2026-12-02 05:38:18.641 [info] > git rev-parse HEAD [72ms]
+2026-12-02 05:38:18.641 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:38:18.646 [info] > git remote --verbose [36ms]
+2026-12-02 05:38:18.650 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:38:18.655 [info] > git symbolic-ref --short HEAD [59ms]
+2026-12-02 05:38:18.659 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:38:18.683 [info] > git config --get commit.template [45ms]
+2026-12-02 05:38:18.687 [info] > git rev-parse HEAD [8ms]
+2026-12-02 05:38:18.688 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:38:19.600 [info] > git check-ignore -v -z --stdin [33ms]
+2026-12-02 05:39:57.280 [info] > git rev-parse --show-toplevel [6ms]
+2026-12-02 05:39:57.282 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 05:39:57.694 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat -n50 --skip=0 --topo-order --decorate=full --stdin [458ms]
+2026-12-02 05:39:57.822 [info] > git check-ignore -v -z --stdin [28ms]
+2026-12-02 05:42:03.173 [info] > git config --get commit.template [31ms]
+2026-12-02 05:42:03.543 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/CD15315-v2 refs/remotes/CD15315-v2 [430ms]
+2026-12-02 05:42:03.965 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [314ms]
+2026-12-02 05:42:07.845 [info] > git check-ignore -v -z --stdin [322ms]
+2026-12-02 05:42:25.358 [info] > git status -z -uall [21736ms]
+2026-12-02 05:42:30.416 [info] > git config --get commit.template [29ms]
+2026-12-02 05:42:30.492 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/CD15315-v2 refs/remotes/CD15315-v2 [79ms]
+2026-12-02 05:42:30.579 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [51ms]
+2026-12-02 05:42:30.655 [info] > git check-ignore -v -z --stdin [31ms]
+2026-12-02 05:42:31.025 [info] > git status -z -uall [513ms]

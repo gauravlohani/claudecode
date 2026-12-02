@@ -1,0 +1,41 @@
+2026-12-02 05:28:32.972 [info] Extension host with pid 75 started
+2026-12-02 05:28:32.981 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/10276bfe/vscode.lock': Lock acquired.
+2026-12-02 05:28:33.382 [info] ExtensionService#_doActivateExtension formulahendry.auto-close-tag, startup: true, activationEvent: '*'
+2026-12-02 05:28:33.388 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-12-02 05:28:33.393 [info] ExtensionService#_doActivateExtension synedra.auto-run-command, startup: true, activationEvent: '*'
+2026-12-02 05:28:33.698 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-12-02 05:28:33.704 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-12-02 05:28:35.366 [info] Eager extensions activated
+2026-12-02 05:28:35.366 [info] ExtensionService#_doActivateExtension Anthropic.claude-code, startup: false, activationEvent: 'onStartupFinished'
+2026-12-02 05:28:35.371 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2026-12-02 05:28:35.376 [info] ExtensionService#_doActivateExtension cweijan.vscode-database-client2, startup: false, activationEvent: 'onStartupFinished'
+2026-12-02 05:28:35.382 [info] ExtensionService#_doActivateExtension dbaeumer.vscode-eslint, startup: false, activationEvent: 'onStartupFinished'
+2026-12-02 05:28:35.387 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-12-02 05:28:35.392 [info] ExtensionService#_doActivateExtension ecmel.vscode-html-css, startup: false, activationEvent: 'onStartupFinished'
+2026-12-02 05:28:35.397 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-12-02 05:28:35.402 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: false, activationEvent: 'onStartupFinished'
+2026-12-02 05:28:37.507 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-12-02 05:28:37.516 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-12-02 05:28:37.521 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-12-02 05:28:37.526 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-12-02 05:28:37.689 [error] Error: Extension dbclient-jdbc not found!
+	at r.upgradeJDBC (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/cweijan.vscode-database-client2-8.4.0/out/extension.js:177276:13)
+	at r.initTreeView (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/cweijan.vscode-database-client2-8.4.0/out/extension.js:187998:8)
+	at r.init (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/cweijan.vscode-database-client2-8.4.0/out/extension.js:187995:52)
+	at _Lr (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/cweijan.vscode-database-client2-8.4.0/out/extension.js:188948:10)
+	at vy.kb (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:116:15342)
+	at vy.jb (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:116:15087)
+	at file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:116:13245
+	at async Lb.n (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:13382)
+	at async Lb.m (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:13345)
+	at async Lb.l (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:12801)
+2026-12-02 05:28:37.740 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-12-02 05:28:37.792 [warning] DiagnosticCollection with name 'eslint' does already exist.
+2026-12-02 05:32:25.545 [warning] [Decorations] CAPPING events from decorations provider vscode.git 341
+2026-12-02 05:32:25.853 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-12-02 05:32:25.886 [warning] [Decorations] CAPPING events from decorations provider vscode.git 341
+2026-12-02 05:37:48.251 [warning] [Decorations] CAPPING events from decorations provider vscode.git 341
+2026-12-02 05:37:53.627 [warning] [Decorations] CAPPING events from decorations provider vscode.git 941
+2026-12-02 05:37:54.528 [warning] [Decorations] CAPPING events from decorations provider vscode.git 941
+2026-12-02 05:42:25.362 [warning] [Decorations] CAPPING events from decorations provider vscode.git 341
+2026-12-02 05:42:31.030 [warning] [Decorations] CAPPING events from decorations provider vscode.git 342

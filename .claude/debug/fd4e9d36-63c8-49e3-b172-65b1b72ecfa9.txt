@@ -1,0 +1,363 @@
+2026-12-02T05:42:58.026Z [DEBUG] Watching for changes in setting files /voc/work/.claude...
+2026-12-02T05:42:58.118Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-12-02T05:42:58.118Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-12-02T05:42:58.118Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-12-02T05:42:58.123Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-12-02T05:42:58.156Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-12-02T05:42:58.157Z [DEBUG] Total LSP servers loaded: 0
+2026-12-02T05:42:58.158Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-12-02T05:42:58.158Z [DEBUG] LSP manager initialized with 0 servers
+2026-12-02T05:42:58.158Z [DEBUG] LSP server manager initialized successfully
+2026-12-02T05:42:58.158Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-12-02T05:42:58.158Z [DEBUG] [STARTUP] MCP configs loaded in 35ms
+2026-12-02T05:42:58.160Z [DEBUG] [STARTUP] Running setup()...
+2026-12-02T05:42:58.174Z [DEBUG] Stats cache does not exist, returning empty cache
+2026-12-02T05:42:58.174Z [DEBUG] Stats cache empty, processing all historical data in background
+2026-12-02T05:42:58.242Z [DEBUG] Loading skills from: managed=/etc/claude-code/.claude/skills, user=/voc/work/.claude/skills, project=[]
+2026-12-02T05:42:58.260Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-12-02T05:42:58.302Z [DEBUG] Writing to temp file: /voc/work/.claude/todos/fd4e9d36-63c8-49e3-b172-65b1b72ecfa9-agent-fd4e9d36-63c8-49e3-b172-65b1b72ecfa9.json.tmp.2950.1796190178302
+2026-12-02T05:42:58.319Z [DEBUG] Temp file written successfully, size: 2 bytes
+2026-12-02T05:42:58.319Z [DEBUG] Renaming /voc/work/.claude/todos/fd4e9d36-63c8-49e3-b172-65b1b72ecfa9-agent-fd4e9d36-63c8-49e3-b172-65b1b72ecfa9.json.tmp.2950.1796190178302 to /voc/work/.claude/todos/fd4e9d36-63c8-49e3-b172-65b1b72ecfa9-agent-fd4e9d36-63c8-49e3-b172-65b1b72ecfa9.json
+2026-12-02T05:42:58.324Z [DEBUG] File /voc/work/.claude/todos/fd4e9d36-63c8-49e3-b172-65b1b72ecfa9-agent-fd4e9d36-63c8-49e3-b172-65b1b72ecfa9.json written atomically
+2026-12-02T05:42:58.366Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-12-02T05:42:58.366Z [DEBUG] Total plugin skills loaded: 0
+2026-12-02T05:42:58.366Z [DEBUG] Total plugin commands loaded: 0
+2026-12-02T05:42:58.366Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-12-02T05:42:58.419Z [DEBUG] [STARTUP] setup() completed in 259ms
+2026-12-02T05:42:58.419Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-12-02T05:42:58.433Z [DEBUG] Total plugin agents loaded: 0
+2026-12-02T05:42:58.433Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, legacy commands: 0)
+2026-12-02T05:42:58.433Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2026-12-02T05:42:58.434Z [DEBUG] [STARTUP] Commands and agents loaded in 15ms
+2026-12-02T05:42:58.496Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-12-02T05:42:58.544Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2026-12-02T05:42:58.544Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:42:58.544Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2026-12-02T05:42:58.570Z [DEBUG] Total plugin output styles loaded: 0
+2026-12-02T05:42:58.623Z [DEBUG] Git remote URL: https://github.com/udacity/cd14715-claude-code-classroom
+2026-12-02T05:42:58.624Z [DEBUG] Parsed repository: udacity/cd14715-claude-code-classroom from https://github.com/udacity/cd14715-claude-code-classroom
+2026-12-02T05:42:58.624Z [DEBUG] Parsed repository: udacity/cd14715-claude-code-classroom from URL: https://github.com/udacity/cd14715-claude-code-classroom
+2026-12-02T05:42:58.677Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.2950.1796190178677
+2026-12-02T05:42:58.677Z [DEBUG] Preserving file permissions: 100600
+2026-12-02T05:42:58.699Z [DEBUG] Temp file written successfully, size: 4730 bytes
+2026-12-02T05:42:58.703Z [DEBUG] Applied original permissions to temp file
+2026-12-02T05:42:58.703Z [DEBUG] Renaming /voc/work/.claude.json.tmp.2950.1796190178677 to /voc/work/.claude.json
+2026-12-02T05:42:58.717Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-12-02T05:42:58.725Z [DEBUG] Added /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter to tracked paths for repo udacity/cd14715-claude-code-classroom
+2026-12-02T05:42:58.844Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2026-12-02T05:42:58.845Z [DEBUG] Looking for shell config file: /voc/work/.bashrc
+2026-12-02T05:42:58.851Z [DEBUG] Snapshots directory: /voc/work/.claude/shell-snapshots
+2026-12-02T05:42:58.854Z [DEBUG] Creating snapshot at: /voc/work/.claude/shell-snapshots/snapshot-bash-1796190178851-nau3sm.sh
+2026-12-02T05:42:58.854Z [DEBUG] Shell binary exists: true
+2026-12-02T05:42:58.854Z [DEBUG] Execution timeout: 10000ms
+2026-12-02T05:42:58.862Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/vendor/ripgrep/x64-linux/rg)
+2026-12-02T05:42:58.885Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-02T05:42:58.885Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-02T05:42:58.885Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-12-02T05:42:58.885Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-12-02T05:42:58.900Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-12-02T05:42:58.900Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:42:58.900Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-12-02T05:42:59.116Z [DEBUG] Getting matching hook commands for SubagentStart with query: Explore
+2026-12-02T05:42:59.116Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:42:59.116Z [DEBUG] Matched 0 unique hooks for query "Explore" (0 before deduplication)
+2026-12-02T05:42:59.117Z [DEBUG] Getting matching hook commands for SubagentStart with query: Plan
+2026-12-02T05:42:59.117Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:42:59.117Z [DEBUG] Matched 0 unique hooks for query "Plan" (0 before deduplication)
+2026-12-02T05:42:59.117Z [DEBUG] Getting matching hook commands for SubagentStart with query: Bash
+2026-12-02T05:42:59.117Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:42:59.117Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:42:59.123Z [DEBUG] Skills and commands included in Skill tool:
+2026-12-02T05:42:59.218Z [DEBUG] Shell snapshot created successfully (3013 bytes)
+2026-12-02T05:42:59.342Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.2950.1796190179342
+2026-12-02T05:42:59.342Z [DEBUG] Preserving file permissions: 100600
+2026-12-02T05:42:59.361Z [DEBUG] Temp file written successfully, size: 4731 bytes
+2026-12-02T05:42:59.366Z [DEBUG] Applied original permissions to temp file
+2026-12-02T05:42:59.366Z [DEBUG] Renaming /voc/work/.claude.json.tmp.2950.1796190179342 to /voc/work/.claude.json
+2026-12-02T05:42:59.388Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-12-02T05:42:59.450Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.2950.1796190179450
+2026-12-02T05:42:59.450Z [DEBUG] Preserving file permissions: 100600
+2026-12-02T05:42:59.469Z [DEBUG] Temp file written successfully, size: 4769 bytes
+2026-12-02T05:42:59.474Z [DEBUG] Applied original permissions to temp file
+2026-12-02T05:42:59.474Z [DEBUG] Renaming /voc/work/.claude.json.tmp.2950.1796190179450 to /voc/work/.claude.json
+2026-12-02T05:42:59.492Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-12-02T05:42:59.553Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.2950.1796190179553
+2026-12-02T05:42:59.553Z [DEBUG] Preserving file permissions: 100600
+2026-12-02T05:42:59.575Z [DEBUG] Temp file written successfully, size: 4805 bytes
+2026-12-02T05:42:59.580Z [DEBUG] Applied original permissions to temp file
+2026-12-02T05:42:59.580Z [DEBUG] Renaming /voc/work/.claude.json.tmp.2950.1796190179553 to /voc/work/.claude.json
+2026-12-02T05:42:59.593Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-12-02T05:43:01.166Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.2950.1796190181166
+2026-12-02T05:43:01.166Z [DEBUG] Preserving file permissions: 100600
+2026-12-02T05:43:01.184Z [DEBUG] Temp file written successfully, size: 4876 bytes
+2026-12-02T05:43:01.188Z [DEBUG] Applied original permissions to temp file
+2026-12-02T05:43:01.188Z [DEBUG] Renaming /voc/work/.claude.json.tmp.2950.1796190181166 to /voc/work/.claude.json
+2026-12-02T05:43:01.207Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-12-02T05:43:01.298Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.2950.1796190181298
+2026-12-02T05:43:01.298Z [DEBUG] Preserving file permissions: 100600
+2026-12-02T05:43:01.317Z [DEBUG] Temp file written successfully, size: 4922 bytes
+2026-12-02T05:43:01.322Z [DEBUG] Applied original permissions to temp file
+2026-12-02T05:43:01.322Z [DEBUG] Renaming /voc/work/.claude.json.tmp.2950.1796190181298 to /voc/work/.claude.json
+2026-12-02T05:43:01.334Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-12-02T05:43:01.353Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-02T05:43:01.354Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-02T05:43:02.085Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:02.176Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:02.216Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:02.242Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:02.254Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:02.602Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.2950.1796190182602
+2026-12-02T05:43:02.603Z [DEBUG] Preserving file permissions: 100600
+2026-12-02T05:43:02.621Z [DEBUG] Temp file written successfully, size: 5158 bytes
+2026-12-02T05:43:02.626Z [DEBUG] Applied original permissions to temp file
+2026-12-02T05:43:02.626Z [DEBUG] Renaming /voc/work/.claude.json.tmp.2950.1796190182602 to /voc/work/.claude.json
+2026-12-02T05:43:02.644Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-12-02T05:43:03.054Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-02T05:43:03.055Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-02T05:43:03.055Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-12-02T05:43:03.055Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-12-02T05:43:03.486Z [ERROR] "Error: Error: 1P event logging: 54 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-12-02T05:43:03.486Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 54 events\\n    at Ki1.doExport (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 54 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-12-02T05:43:03.887Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:03.934Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:03.936Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:03.936Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:03.936Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:04.004Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-02T05:43:04.028Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:04.029Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:04.029Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:04.029Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:04.124Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-12-02T05:43:04.125Z [DEBUG] executePreToolHooks called for tool: Read
+2026-12-02T05:43:04.125Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-12-02T05:43:04.125Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:04.125Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-12-02T05:43:04.125Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-12-02T05:43:04.125Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:04.125Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-12-02T05:43:04.509Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:04.648Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:04.659Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:04.660Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:04.660Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:04.660Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:04.703Z [DEBUG] tree-sitter: loaded from disk
+2026-12-02T05:43:04.760Z [DEBUG] No session environment scripts found
+2026-12-02T05:43:04.855Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-02T05:43:04.862Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-12-02T05:43:04.862Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:04.862Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:04.924Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-02T05:43:04.924Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-02T05:43:04.924Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-12-02T05:43:04.924Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-12-02T05:43:05.040Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:05.406Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:05.492Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:05.493Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:05.493Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:05.493Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:05.520Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:05.552Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-02T05:43:05.587Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:05.587Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:05.587Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:05.587Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:06.044Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:06.045Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:06.045Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:06.045Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:06.149Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:06.150Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:06.183Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-02T05:43:06.183Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-02T05:43:06.183Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-12-02T05:43:06.183Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-12-02T05:43:06.749Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:06.942Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:07.025Z [DEBUG] executePreToolHooks called for tool: Read
+2026-12-02T05:43:07.026Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-12-02T05:43:07.026Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:07.026Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-12-02T05:43:07.216Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:07.217Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:07.217Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:07.217Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:07.279Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-02T05:43:07.586Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:07.586Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:07.586Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:07.586Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:07.595Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-02T05:43:07.595Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-02T05:43:07.595Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-02T05:43:07.615Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:07.812Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:08.171Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:08.224Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:08.230Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:08.400Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addRules\",\n    \"rules\": [\n      {\n        \"toolName\": \"Bash\",\n        \"ruleContent\": \"cat:*\"\n      }\n    ],\n    \"behavior\": \"allow\",\n    \"destination\": \"localSettings\"\n  }\n]"
+2026-12-02T05:43:08.458Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-02T05:43:08.458Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-02T05:43:08.458Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-12-02T05:43:08.458Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-12-02T05:43:08.583Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-12-02T05:43:08.584Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-12-02T05:43:08.584Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:08.584Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-12-02T05:43:08.654Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:08.654Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:08.654Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:08.654Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:08.708Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-02T05:43:09.070Z [ERROR] "Error: Error: 1P event logging: 180 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-12-02T05:43:09.071Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 180 events\\n    at Ki1.doExport (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 180 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-12-02T05:43:09.077Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:09.225Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:09.332Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:09.379Z [DEBUG] executePreToolHooks called for tool: Read
+2026-12-02T05:43:09.379Z [DEBUG] executePreToolHooks called for tool: Read
+2026-12-02T05:43:09.380Z [DEBUG] executePreToolHooks called for tool: Read
+2026-12-02T05:43:09.380Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-12-02T05:43:09.380Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:09.380Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-12-02T05:43:09.380Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-12-02T05:43:09.380Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:09.380Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-12-02T05:43:09.381Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-12-02T05:43:09.381Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:09.381Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-12-02T05:43:09.564Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:09.565Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:09.565Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:09.565Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:09.600Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-02T05:43:09.605Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-12-02T05:43:09.605Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:09.605Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:09.659Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-02T05:43:09.659Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-02T05:43:09.659Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-12-02T05:43:09.659Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-12-02T05:43:10.037Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-12-02T05:43:10.039Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-12-02T05:43:10.039Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:10.039Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-12-02T05:43:10.122Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:10.141Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:10.452Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:10.757Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:11.013Z [DEBUG] executePreToolHooks called for tool: Read
+2026-12-02T05:43:11.014Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-12-02T05:43:11.014Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:11.014Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-12-02T05:43:11.043Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-12-02T05:43:11.043Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:11.043Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-12-02T05:43:11.091Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-12-02T05:43:11.091Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:11.091Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-12-02T05:43:11.114Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-02T05:43:11.114Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-02T05:43:11.114Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-12-02T05:43:11.114Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-12-02T05:43:11.900Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:12.044Z [DEBUG] executePreToolHooks called for tool: Grep
+2026-12-02T05:43:12.046Z [DEBUG] Getting matching hook commands for PreToolUse with query: Grep
+2026-12-02T05:43:12.046Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:12.046Z [DEBUG] Matched 0 unique hooks for query "Grep" (0 before deduplication)
+2026-12-02T05:43:12.601Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:13.044Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-12-02T05:43:13.044Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:13.044Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-12-02T05:43:13.184Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:13.184Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:13.184Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:13.184Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:13.193Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addRules\",\n    \"rules\": [\n      {\n        \"toolName\": \"Read\",\n        \"ruleContent\": \"//voc/work/py3.10-exercises/cd14715-claude-code-classroom/**\"\n      }\n    ],\n    \"behavior\": \"allow\",\n    \"destination\": \"session\"\n  }\n]"
+2026-12-02T05:43:13.296Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-02T05:43:13.296Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-02T05:43:13.296Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-12-02T05:43:13.296Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-12-02T05:43:13.375Z [DEBUG] executePreToolHooks called for tool: Read
+2026-12-02T05:43:13.376Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-12-02T05:43:13.376Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:13.376Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-12-02T05:43:13.918Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:14.019Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:14.407Z [ERROR] "Error: Error: 1P event logging: 97 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-12-02T05:43:14.407Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 97 events\\n    at Ki1.doExport (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 97 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-12-02T05:43:14.424Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-12-02T05:43:14.425Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-12-02T05:43:14.425Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:14.425Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-12-02T05:43:14.747Z [DEBUG] executePreToolHooks called for tool: Read
+2026-12-02T05:43:14.747Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-12-02T05:43:14.747Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:14.747Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-12-02T05:43:15.324Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-12-02T05:43:15.324Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:15.324Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-12-02T05:43:15.365Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:15.426Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-02T05:43:15.426Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-02T05:43:15.426Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-12-02T05:43:15.426Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-12-02T05:43:16.074Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:16.075Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:16.075Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:16.075Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:16.113Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:16.600Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-12-02T05:43:16.601Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-12-02T05:43:16.601Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:16.601Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-12-02T05:43:16.686Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:16.713Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-12-02T05:43:16.713Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:16.713Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-12-02T05:43:16.768Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-02T05:43:16.768Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-02T05:43:16.768Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-12-02T05:43:16.768Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-12-02T05:43:17.400Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:17.683Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:17.684Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:17.684Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:17.684Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:17.882Z [DEBUG] executePreToolHooks called for tool: Read
+2026-12-02T05:43:17.883Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-12-02T05:43:17.883Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:17.883Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-12-02T05:43:17.886Z [ERROR] "Error: Error: EISDIR: illegal operation on a directory, read\n    at Module.readFileSync (node:fs:442:20)\n    at file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:9:457\n    at QK (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:8:33658)\n    at Object.readFileSync (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:9:426)\n    at UsB (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:4876:23151)\n    at Object.call (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1681:942)\n    at LG7 (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:3438:26195)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+2026-12-02T05:43:17.887Z [DEBUG] Getting matching hook commands for PostToolUseFailure with query: Read
+2026-12-02T05:43:17.887Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:17.887Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-12-02T05:43:17.946Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-02T05:43:17.946Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-02T05:43:17.946Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-12-02T05:43:17.946Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-12-02T05:43:18.304Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:18.618Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:19.279Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-12-02T05:43:19.280Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-12-02T05:43:19.280Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:19.280Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-12-02T05:43:19.284Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addRules\",\n    \"rules\": [\n      {\n        \"toolName\": \"Read\",\n        \"ruleContent\": \"//voc/work/py3.10-exercises/cd14715-claude-code-classroom/**\"\n      }\n    ],\n    \"behavior\": \"allow\",\n    \"destination\": \"session\"\n  }\n]"
+2026-12-02T05:43:19.342Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-02T05:43:19.342Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-02T05:43:19.342Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-12-02T05:43:19.342Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-12-02T05:43:19.546Z [ERROR] "Error: Error: 1P event logging: 84 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-12-02T05:43:19.546Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 84 events\\n    at Ki1.doExport (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 84 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-12-02T05:43:19.948Z [DEBUG] Stream started - received first chunk
+2026-12-02T05:43:21.176Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-12-02T05:43:21.176Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:21.176Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-12-02T05:43:22.009Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2026-12-02T05:43:22.009Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:22.009Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-12-02T05:43:22.014Z [DEBUG] Getting matching hook commands for SessionEnd with query: other
+2026-12-02T05:43:22.014Z [DEBUG] Found 0 hook matchers in settings
+2026-12-02T05:43:22.014Z [DEBUG] Matched 0 unique hooks for query "other" (0 before deduplication)

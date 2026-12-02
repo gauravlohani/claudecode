@@ -1,0 +1,15 @@
+2026-12-02 05:28:20.122 [info] 
+
+
+
+
+2026-12-02 05:28:20.155 [info] Extension host agent started.
+2026-12-02 05:28:20.181 [info] Started initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2026-12-02 05:28:20.213 [info] Completed initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2026-12-02 05:28:27.409 [info] [172.16.11.65][53c4e2bd][ManagementConnection] New connection established.
+2026-12-02 05:28:30.805 [info] [172.16.11.65][0dbe436c][ExtensionHostConnection] New connection established.
+2026-12-02 05:28:30.827 [info] [172.16.11.65][0dbe436c][ExtensionHostConnection] <75> Launched Extension Host Process.
+2026-12-02 06:11:37.871 [info] [172.16.11.65][53c4e2bd][ManagementConnection] The client has reconnected.
+2026-12-02 06:11:37.894 [info] [172.16.11.65][0dbe436c][ExtensionHostConnection] The client has reconnected.
+2026-12-02 06:25:19.433 [info] [172.16.11.65][53c4e2bd][ManagementConnection] The client has reconnected.
+2026-12-02 07:15:41.789 [info] [172.16.11.65][53c4e2bd][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

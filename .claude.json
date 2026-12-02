@@ -1,0 +1,168 @@
+{
+  "numStartups": 1,
+  "customApiKeyResponses": {
+    "approved": [],
+    "rejected": [
+      "m2HbZgOovMnycc3s6Tsl"
+    ]
+  },
+  "tipsHistory": {
+    "new-user-warmup": 1,
+    "plan-mode-for-complex-tasks": 1,
+    "memory-command": 1
+  },
+  "cachedStatsigGates": {
+    "tengu_prompt_suggestion": false,
+    "tengu_streaming_tool_execution2": false
+  },
+  "cachedDynamicConfigs": {
+    "tengu_1p_event_batch_config": {}
+  },
+  "cachedGrowthBookFeatures": {
+    "tengu_1p_event_batch_config": {
+      "scheduledDelayMillis": 30000,
+      "maxExportBatchSize": 400,
+      "maxQueueSize": 8192,
+      "path": "/api/event_logging/v2/batch"
+    },
+    "tengu_mcp_tool_search": false,
+    "tengu_scratch": false,
+    "tengu_disable_bypass_permissions_mode": false,
+    "tengu_log_segment_events": false,
+    "tengu_log_datadog_events": true,
+    "tengu_event_sampling_config": {
+      "tengu_plugin_name_collision": {
+        "sample_rate": 0.01
+      },
+      "tengu_session_file_read": {
+        "sample_rate": 0.01
+      },
+      "tengu_skill_file_changed": {
+        "sample_rate": 0
+      },
+      "tengu_api_before_normalize": {
+        "sample_rate": 0
+      },
+      "tengu_api_after_normalize": {
+        "sample_rate": 0
+      },
+      "tengu_query_before_attachments": {
+        "sample_rate": 0
+      },
+      "tengu_query_after_attachments": {
+        "sample_rate": 0
+      },
+      "tengu_api_cache_breakpoints": {
+        "sample_rate": 0.01
+      },
+      "tengu_sysprompt_block": {
+        "sample_rate": 0.01
+      },
+      "tengu_sysprompt_boundary_found": {
+        "sample_rate": 0.01
+      },
+      "tengu_sysprompt_missing_boundary_marker": {
+        "sample_rate": 0.01
+      }
+    },
+    "tengu_tool_pear": false,
+    "tengu_thinkback": false,
+    "tengu_sumi": false,
+    "tengu_c4w_usage_limit_notifications_enabled": true,
+    "tengu-top-of-feed-tip": {
+      "tip": "",
+      "color": ""
+    },
+    "tengu_react_vulnerability_warning": false,
+    "tengu_code_diff_cli": true,
+    "tengu_post_compact_survey": false,
+    "tengu_tool_search_unsupported_models": [
+      "claude-3-5-haiku",
+      "claude-3-haiku",
+      "claude-3-opus",
+      "claude-3-sonnet",
+      "claude-3-5-sonnet",
+      "claude-3-7-sonnet"
+    ],
+    "tengu_ant_attribution_header_new": false,
+    "enhanced_telemetry_beta": false,
+    "tengu_streaming_tool_execution2": false,
+    "strawberry_granite_flag": "N/A",
+    "persimmon_marble_flag": "N/A"
+  },
+  "userID": "f971017c07c479138ed0f93670f46277e38a8a8a204d326292451bf2bde44d9b",
+  "firstStartTime": "2026-12-02T05:37:00.830Z",
+  "sonnet45MigrationComplete": true,
+  "opus45MigrationComplete": true,
+  "opusProMigrationComplete": true,
+  "thinkingMigrationComplete": true,
+  "cachedChromeExtensionInstalled": false,
+  "changelogLastFetched": 1796189867117,
+  "shiftEnterKeyBindingInstalled": true,
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "2.1.7",
+  "projects": {
+    "/voc/work/py3.10-exercises/cd14715-claude-code-classroom": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 1,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastCost": 0.0040506,
+      "lastAPIDuration": 2175,
+      "lastAPIDurationWithoutRetries": 2174,
+      "lastToolDuration": 0,
+      "lastDuration": 242522,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 10,
+      "lastTotalOutputTokens": 128,
+      "lastTotalCacheCreationInputTokens": 656,
+      "lastTotalCacheReadInputTokens": 25806,
+      "lastTotalWebSearchRequests": 0,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 10,
+          "outputTokens": 128,
+          "cacheReadInputTokens": 25806,
+          "cacheCreationInputTokens": 656,
+          "webSearchRequests": 0,
+          "costUSD": 0.0040506
+        }
+      },
+      "lastSessionId": "49f24dd6-c6a8-41dc-9bb1-5adb68a79b72",
+      "exampleFiles": [
+        "research-orchestrator.ts",
+        "github-summarizer.ts",
+        "product-review-analyzer.ts",
+        "README.md",
+        "package-lock.json"
+      ],
+      "exampleFilesGeneratedAt": 1796190182575
+    }
+  },
+  "githubRepoPaths": {
+    "udacity/cd14715-claude-code-classroom": [
+      "/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter",
+      "/voc/work/py3.10-exercises/cd14715-claude-code-classroom"
+    ]
+  },
+  "lastReleaseNotesSeen": "2.1.7",
+  "officialMarketplaceAutoInstallAttempted": true,
+  "officialMarketplaceAutoInstalled": false,
+  "officialMarketplaceAutoInstallFailReason": "unknown",
+  "officialMarketplaceAutoInstallRetryCount": 1,
+  "officialMarketplaceAutoInstallLastAttemptTime": 1796189897607,
+  "officialMarketplaceAutoInstallNextRetryTime": 1796197097607
+}

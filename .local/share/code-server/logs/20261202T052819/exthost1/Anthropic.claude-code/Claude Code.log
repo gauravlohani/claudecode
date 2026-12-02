@@ -1,0 +1,30 @@
+2026-12-02 05:28:37.734 [info] Claude code extension is now active?
+2026-12-02 05:28:37.735 [info] MCP Server running on port 63603 (localhost only)
+2026-12-02 05:37:46.752 [info] New WS connection from: /
+2026-12-02 05:37:46.755 [info] MCP server connected to transport
+2026-12-02 05:37:46.760 [info] [DiagnosticStreamManager] Started streaming diagnostics
+2026-12-02 05:37:46.765 [info] Registered diagnostic client: client_0
+2026-12-02 05:37:53.341 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-12-02 05:37:54.116 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-12-02 05:37:54.876 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-12-02 05:38:19.004 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-12-02 05:39:57.292 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-12-02 05:39:57.386 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-12-02 05:40:41.202 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-12-02 05:40:42.392 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 2 files
+2026-12-02 05:40:42.745 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-12-02 05:40:47.531 [info] Closing all diff tabs in the editor...
+2026-12-02 05:40:47.531 [info] Closed 0 diff tabs.
+2026-12-02 05:41:02.510 [info] New WS connection from: /
+2026-12-02 05:41:02.510 [info] Disconnecting previous WebSocket client
+2026-12-02 05:41:02.516 [info] [DiagnosticStreamManager] Unregistered client client_0. Total clients: 0
+2026-12-02 05:41:02.521 [info] [DiagnosticStreamManager] Stopped streaming diagnostics
+2026-12-02 05:41:02.525 [info] Unregistered previous diagnostic client: client_0
+2026-12-02 05:41:02.530 [info] MCP server connected to transport
+2026-12-02 05:41:02.536 [info] [DiagnosticStreamManager] Started streaming diagnostics
+2026-12-02 05:41:02.541 [info] Registered diagnostic client: client_1
+2026-12-02 05:41:02.548 [info] WS client disconnected
+2026-12-02 05:41:02.695 [info] WS client disconnected
+2026-12-02 05:41:02.695 [info] [DiagnosticStreamManager] Unregistered client client_1. Total clients: 0
+2026-12-02 05:41:02.700 [info] [DiagnosticStreamManager] Stopped streaming diagnostics
+2026-12-02 05:41:02.705 [info] Unregistered diagnostic client: client_1

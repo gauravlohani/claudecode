@@ -1,0 +1,90 @@
+2026-12-02 11:56:33.462 [info] [main] Log level: Info
+2026-12-02 11:56:33.462 [info] [main] Validating found git in: "git"
+2026-12-02 11:56:33.466 [info] [main] Using git "2.25.1" from "git"
+2026-12-02 11:56:33.472 [info] [Model][doInitialScan] Initial repository scan started
+2026-12-02 11:56:33.476 [info] > git rev-parse --show-toplevel [79ms]
+2026-12-02 11:56:33.482 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:33.487 [info] > git rev-parse --show-toplevel [220ms]
+2026-12-02 11:56:33.492 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:33.498 [info] > git rev-parse --show-toplevel [164ms]
+2026-12-02 11:56:33.503 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:33.620 [info] > git rev-parse --show-toplevel [80ms]
+2026-12-02 11:56:33.625 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:33.770 [info] > git rev-parse --show-toplevel [79ms]
+2026-12-02 11:56:33.775 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:33.843 [info] > git rev-parse --show-toplevel [35ms]
+2026-12-02 11:56:33.848 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:33.924 [info] > git rev-parse --show-toplevel [40ms]
+2026-12-02 11:56:33.929 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:33.993 [info] > git rev-parse --show-toplevel [36ms]
+2026-12-02 11:56:33.998 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:34.085 [info] > git rev-parse --show-toplevel [56ms]
+2026-12-02 11:56:34.090 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:34.206 [info] > git rev-parse --show-toplevel [71ms]
+2026-12-02 11:56:34.219 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:34.278 [info] > git rev-parse --show-toplevel [29ms]
+2026-12-02 11:56:34.284 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:34.411 [info] > git rev-parse --show-toplevel [78ms]
+2026-12-02 11:56:34.416 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:34.422 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-12-02 11:56:34.473 [info] > git rev-parse --show-toplevel [19ms]
+2026-12-02 11:56:34.478 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:56:37.331 [info] > git rev-parse --show-toplevel [12ms]
+2026-12-02 11:56:37.336 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-02 11:57:15.149 [info] > git init [725ms]
+2026-12-02 11:57:15.186 [info] > git rev-parse --show-toplevel [20ms]
+2026-12-02 11:57:15.249 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [48ms]
+2026-12-02 11:57:15.261 [info] [Model][openRepository] Opened repository (path): /voc/work
+2026-12-02 11:57:15.261 [info] [Model][openRepository] Opened repository (real path): /voc/work
+2026-12-02 11:57:15.266 [info] [Model][openRepository] Opened repository (kind): repository
+2026-12-02 11:57:15.295 [info] [Git][getRemotes] No remotes found in the git config file
+2026-12-02 11:57:15.322 [info] > git config --get commit.template [12ms]
+2026-12-02 11:57:15.323 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [30ms]
+2026-12-02 11:57:15.328 [warning] [Git][getBranch] No such branch: master
+2026-12-02 11:57:15.407 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [34ms]
+2026-12-02 11:57:16.285 [info] > git check-ignore -v -z --stdin [23ms]
+2026-12-02 11:57:16.933 [info] > git show --textconv :py3.13-exercises-and-project/Configure Claude Code for a Multi-Surface Monorepo Team/04-plan-mode-and-explore-decision-doc/solution/CLAUDE.md [19ms]
+2026-12-02 11:57:16.952 [info] > git ls-files --stage -- py3.13-exercises-and-project/Configure Claude Code for a Multi-Surface Monorepo Team/04-plan-mode-and-explore-decision-doc/solution/CLAUDE.md [21ms]
+2026-12-02 11:57:16.971 [info] > git hash-object -t tree /dev/null [21ms]
+2026-12-02 11:57:16.972 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/py3.13-exercises-and-project/Configure%20Claude%20Code%20for%20a%20Multi-Surface%20Monorepo%20Team/04-plan-mode-and-explore-decision-doc/solution/CLAUDE.md.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fpy3.13-exercises-and-project%2FConfigure%20Claude%20Code%20for%20a%20Multi-Surface%20Monorepo%20Team%2F04-plan-mode-and-explore-decision-doc%2Fsolution%2FCLAUDE.md%22%2C%22ref%22%3A%22%22%7D
+2026-12-02 11:57:16.980 [info] > git hash-object -t tree /dev/null [11ms]
+2026-12-02 11:57:16.982 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/py3.13-exercises-and-project/Configure%20Claude%20Code%20for%20a%20Multi-Surface%20Monorepo%20Team/04-plan-mode-and-explore-decision-doc/solution/CLAUDE.md.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fpy3.13-exercises-and-project%2FConfigure%20Claude%20Code%20for%20a%20Multi-Surface%20Monorepo%20Team%2F04-plan-mode-and-explore-decision-doc%2Fsolution%2FCLAUDE.md%22%2C%22ref%22%3A%22%22%7D
+2026-12-02 11:57:20.237 [info] > git status -z -uall [4885ms]
+2026-12-02 11:57:20.705 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [345ms]
+2026-12-02 11:57:20.706 [warning] [Git][getBranch] No such branch: master
+2026-12-02 11:57:20.712 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
+2026-12-02 11:57:20.722 [info] > git config --get commit.template [27ms]
+2026-12-02 11:57:20.750 [info] [Git][getRemotes] No remotes found in the git config file
+2026-12-02 11:57:20.787 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [38ms]
+2026-12-02 11:57:20.788 [warning] [Git][getBranch] No such branch: master
+2026-12-02 11:57:20.859 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [24ms]
+2026-12-02 11:57:21.014 [info] > git status -z -uall [204ms]
+2026-12-02 11:57:21.412 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat -n50 --skip=0 --topo-order --decorate=full --stdin [19ms]
+2026-12-02 11:57:21.412 [info] fatal: bad revision 'refs/heads/master'
+2026-12-02 11:57:21.418 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/master"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/master'\n"
+}
+2026-12-02 11:57:21.926 [info] > git check-ignore -v -z --stdin [13ms]
+2026-12-02 11:59:19.247 [info] [Git][getRemotes] No remotes found in the git config file
+2026-12-02 11:59:19.251 [info] > git config --get commit.template [37ms]
+2026-12-02 11:59:19.259 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [13ms]
+2026-12-02 11:59:19.262 [warning] [Git][getBranch] No such branch: master
+2026-12-02 11:59:19.340 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [24ms]
+2026-12-02 11:59:24.835 [info] > git status -z -uall [5542ms]

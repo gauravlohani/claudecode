@@ -1,0 +1,560 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.4
+2 info using node@v22.4.1
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/.npmrc
+5 silly config load:file:/voc/work/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:/voc/work/.npm/_logs/2026-12-02T05_41_33_106Z-
+10 verbose logfile /voc/work/.npm/_logs/2026-12-02T05_41_33_106Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly fetch manifest @anthropic-ai/claude-agent-sdk@^0.1.76
+15 silly packumentCache full:https://registry.npmjs.org/@anthropic-ai%2fclaude-agent-sdk cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@anthropic-ai%2fclaude-agent-sdk 1102ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@anthropic-ai%2fclaude-agent-sdk set size:undefined disposed:false
+18 silly fetch manifest zod@^3.25.0 || ^4.0.0
+19 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/zod 2902ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/zod set size:undefined disposed:false
+22 silly fetch manifest dotenv@^17.2.3
+23 silly packumentCache full:https://registry.npmjs.org/dotenv cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/dotenv 279ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/dotenv set size:undefined disposed:false
+26 silly fetch manifest @types/node@^25.0.3
+27 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 6676ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:undefined disposed:false
+30 silly fetch manifest tsx@^4.21.0
+31 silly packumentCache full:https://registry.npmjs.org/tsx cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/tsx 98ms (cache revalidated)
+33 silly packumentCache full:https://registry.npmjs.org/tsx set size:349770 disposed:false
+34 silly fetch manifest typescript@^5.9.3
+35 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/typescript 10276ms (cache miss)
+37 silly packumentCache full:https://registry.npmjs.org/typescript set size:undefined disposed:false
+38 silly placeDep ROOT @anthropic-ai/claude-agent-sdk@0.1.77 OK for: warm-up-exercise@1.0.0 want: ^0.1.76
+39 silly placeDep ROOT zod@4.6.7 OK for: @anthropic-ai/claude-agent-sdk@0.1.77 want: ^3.25.0 || ^4.0.0
+40 silly placeDep ROOT @types/node@25.9.12 OK for: warm-up-exercise@1.0.0 want: ^25.0.3
+41 silly placeDep ROOT dotenv@17.4.2 OK for: warm-up-exercise@1.0.0 want: ^17.2.3
+42 silly placeDep ROOT tsx@4.23.15 OK for: warm-up-exercise@1.0.0 want: ^4.21.0
+43 silly placeDep ROOT typescript@5.9.3 OK for: warm-up-exercise@1.0.0 want: ^5.9.3
+44 silly fetch manifest @img/sharp-linux-arm@^0.33.5
+45 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm cache-miss
+46 silly fetch manifest @img/sharp-linux-x64@^0.33.5
+47 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-x64 cache-miss
+48 silly fetch manifest @img/sharp-win32-x64@^0.33.5
+49 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-x64 cache-miss
+50 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-x64 276ms (cache miss)
+51 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-x64 set size:undefined disposed:false
+52 silly fetch manifest @img/sharp-darwin-x64@^0.33.5
+53 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-x64 cache-miss
+54 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-x64 294ms (cache miss)
+55 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-x64 set size:undefined disposed:false
+56 silly fetch manifest @img/sharp-linux-arm64@^0.33.5
+57 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm64 cache-miss
+58 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-arm 334ms (cache miss)
+59 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm set size:undefined disposed:false
+60 silly fetch manifest @img/sharp-darwin-arm64@^0.33.5
+61 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-arm64 cache-miss
+62 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-darwin-x64 255ms (cache miss)
+63 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-x64 set size:undefined disposed:false
+64 silly fetch manifest @img/sharp-linuxmusl-x64@^0.33.5
+65 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 cache-miss
+66 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-arm64 254ms (cache miss)
+67 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm64 set size:undefined disposed:false
+68 silly fetch manifest @img/sharp-linuxmusl-arm64@^0.33.5
+69 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 cache-miss
+70 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-darwin-arm64 258ms (cache miss)
+71 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-arm64 set size:undefined disposed:false
+72 silly fetch manifest undici-types@>=7.24.0 <7.24.7
+73 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+74 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 244ms (cache miss)
+75 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 set size:undefined disposed:false
+76 silly fetch manifest esbuild@~0.28.0
+77 silly packumentCache full:https://registry.npmjs.org/esbuild cache-miss
+78 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 239ms (cache miss)
+79 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 set size:undefined disposed:false
+80 silly fetch manifest fsevents@~2.3.3
+81 silly packumentCache full:https://registry.npmjs.org/fsevents cache-miss
+82 http fetch GET 200 https://registry.npmjs.org/undici-types 244ms (cache miss)
+83 silly packumentCache full:https://registry.npmjs.org/undici-types set size:undefined disposed:false
+84 http fetch GET 200 https://registry.npmjs.org/esbuild 129ms (cache revalidated)
+85 silly packumentCache full:https://registry.npmjs.org/esbuild set size:1264676 disposed:false
+86 http fetch GET 200 https://registry.npmjs.org/fsevents 152ms (cache revalidated)
+87 silly packumentCache full:https://registry.npmjs.org/fsevents set size:182472 disposed:false
+88 silly placeDep ROOT @img/sharp-darwin-arm64@0.33.5 OK for: @anthropic-ai/claude-agent-sdk@0.1.77 want: ^0.33.5
+89 silly placeDep ROOT @img/sharp-darwin-x64@0.33.5 OK for: @anthropic-ai/claude-agent-sdk@0.1.77 want: ^0.33.5
+90 silly placeDep ROOT @img/sharp-linux-arm@0.33.5 OK for: @anthropic-ai/claude-agent-sdk@0.1.77 want: ^0.33.5
+91 silly placeDep ROOT @img/sharp-linux-arm64@0.33.5 OK for: @anthropic-ai/claude-agent-sdk@0.1.77 want: ^0.33.5
+92 silly placeDep ROOT @img/sharp-linux-x64@0.33.5 OK for: @anthropic-ai/claude-agent-sdk@0.1.77 want: ^0.33.5
+93 silly placeDep ROOT @img/sharp-linuxmusl-arm64@0.33.5 OK for: @anthropic-ai/claude-agent-sdk@0.1.77 want: ^0.33.5
+94 silly placeDep ROOT @img/sharp-linuxmusl-x64@0.33.5 OK for: @anthropic-ai/claude-agent-sdk@0.1.77 want: ^0.33.5
+95 silly placeDep ROOT @img/sharp-win32-x64@0.33.5 OK for: @anthropic-ai/claude-agent-sdk@0.1.77 want: ^0.33.5
+96 silly fetch manifest @img/sharp-libvips-darwin-arm64@1.0.4
+97 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 cache-miss
+98 silly fetch manifest @img/sharp-libvips-darwin-x64@1.0.4
+99 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 cache-miss
+100 silly fetch manifest @img/sharp-libvips-linux-arm@1.0.5
+101 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm cache-miss
+102 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 223ms (cache miss)
+103 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 set size:undefined disposed:false
+104 silly fetch manifest @img/sharp-libvips-linux-arm64@1.0.4
+105 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 cache-miss
+106 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 249ms (cache miss)
+107 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 set size:undefined disposed:false
+108 silly fetch manifest @img/sharp-libvips-linux-x64@1.0.4
+109 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 cache-miss
+110 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm 259ms (cache miss)
+111 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm set size:undefined disposed:false
+112 silly fetch manifest @img/sharp-libvips-linuxmusl-arm64@1.0.4
+113 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 cache-miss
+114 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 228ms (cache miss)
+115 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 set size:undefined disposed:false
+116 silly fetch manifest @img/sharp-libvips-linuxmusl-x64@1.0.4
+117 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 cache-miss
+118 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 288ms (cache miss)
+119 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 set size:undefined disposed:false
+120 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 258ms (cache miss)
+121 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 set size:undefined disposed:false
+122 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 145ms (cache miss)
+123 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 set size:undefined disposed:false
+124 silly placeDep ROOT @img/sharp-libvips-darwin-arm64@1.0.4 OK for: @img/sharp-darwin-arm64@0.33.5 want: 1.0.4
+125 silly placeDep ROOT @img/sharp-libvips-darwin-x64@1.0.4 OK for: @img/sharp-darwin-x64@0.33.5 want: 1.0.4
+126 silly placeDep ROOT @img/sharp-libvips-linux-arm@1.0.5 OK for: @img/sharp-linux-arm@0.33.5 want: 1.0.5
+127 silly placeDep ROOT @img/sharp-libvips-linux-arm64@1.0.4 OK for: @img/sharp-linux-arm64@0.33.5 want: 1.0.4
+128 silly placeDep ROOT @img/sharp-libvips-linux-x64@1.0.4 OK for: @img/sharp-linux-x64@0.33.5 want: 1.0.4
+129 silly placeDep ROOT @img/sharp-libvips-linuxmusl-arm64@1.0.4 OK for: @img/sharp-linuxmusl-arm64@0.33.5 want: 1.0.4
+130 silly placeDep ROOT @img/sharp-libvips-linuxmusl-x64@1.0.4 OK for: @img/sharp-linuxmusl-x64@0.33.5 want: 1.0.4
+131 silly placeDep ROOT undici-types@7.24.6 OK for: @types/node@25.9.12 want: >=7.24.0 <7.24.7
+132 silly placeDep ROOT esbuild@0.28.2 OK for: tsx@4.23.15 want: ~0.28.0
+133 silly placeDep ROOT fsevents@2.3.3 OK for: tsx@4.23.15 want: ~2.3.3
+134 silly fetch manifest @esbuild/aix-ppc64@0.28.2
+135 silly packumentCache full:https://registry.npmjs.org/@esbuild%2faix-ppc64 cache-miss
+136 silly fetch manifest @esbuild/linux-arm@0.28.2
+137 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-arm cache-miss
+138 silly fetch manifest @esbuild/linux-x64@0.28.2
+139 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-x64 cache-miss
+140 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-arm 153ms (cache revalidated)
+141 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-arm set size:198596 disposed:false
+142 silly fetch manifest @esbuild/sunos-x64@0.28.2
+143 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fsunos-x64 cache-miss
+144 http fetch GET 200 https://registry.npmjs.org/@esbuild%2faix-ppc64 185ms (cache revalidated)
+145 silly packumentCache full:https://registry.npmjs.org/@esbuild%2faix-ppc64 set size:67797 disposed:false
+146 silly fetch manifest @esbuild/win32-x64@0.28.2
+147 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-x64 cache-miss
+148 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-x64 183ms (cache revalidated)
+149 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-x64 set size:198942 disposed:false
+150 silly fetch manifest @esbuild/darwin-x64@0.28.2
+151 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-x64 cache-miss
+152 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fsunos-x64 149ms (cache revalidated)
+153 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fsunos-x64 set size:199187 disposed:false
+154 silly fetch manifest @esbuild/linux-ia32@0.28.2
+155 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-ia32 cache-miss
+156 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-x64 142ms (cache revalidated)
+157 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-x64 set size:197540 disposed:false
+158 silly fetch manifest @esbuild/netbsd-x64@0.28.2
+159 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fnetbsd-x64 cache-miss
+160 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fdarwin-x64 152ms (cache revalidated)
+161 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-x64 set size:199670 disposed:false
+162 silly fetch manifest @esbuild/win32-ia32@0.28.2
+163 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-ia32 cache-miss
+164 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-ia32 133ms (cache revalidated)
+165 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-ia32 set size:199625 disposed:false
+166 silly fetch manifest @esbuild/android-arm@0.28.2
+167 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-arm cache-miss
+168 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-ia32 116ms (cache revalidated)
+169 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-ia32 set size:199854 disposed:false
+170 silly fetch manifest @esbuild/android-x64@0.28.2
+171 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-x64 cache-miss
+172 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fnetbsd-x64 193ms (cache revalidated)
+173 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fnetbsd-x64 set size:197314 disposed:false
+174 silly fetch manifest @esbuild/freebsd-x64@0.28.2
+175 silly packumentCache full:https://registry.npmjs.org/@esbuild%2ffreebsd-x64 cache-miss
+176 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fandroid-arm 151ms (cache revalidated)
+177 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-arm set size:225217 disposed:false
+178 silly fetch manifest @esbuild/linux-arm64@0.28.2
+179 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-arm64 cache-miss
+180 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fandroid-x64 145ms (cache revalidated)
+181 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-x64 set size:199017 disposed:false
+182 silly fetch manifest @esbuild/linux-ppc64@0.28.2
+183 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-ppc64 cache-miss
+184 http fetch GET 200 https://registry.npmjs.org/@esbuild%2ffreebsd-x64 174ms (cache revalidated)
+185 silly packumentCache full:https://registry.npmjs.org/@esbuild%2ffreebsd-x64 set size:200565 disposed:false
+186 silly fetch manifest @esbuild/linux-s390x@0.28.2
+187 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-s390x cache-miss
+188 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-ppc64 136ms (cache revalidated)
+189 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-ppc64 set size:202845 disposed:false
+190 silly fetch manifest @esbuild/openbsd-x64@0.28.2
+191 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenbsd-x64 cache-miss
+192 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-arm64 192ms (cache revalidated)
+193 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-arm64 set size:200773 disposed:false
+194 silly fetch manifest @esbuild/win32-arm64@0.28.2
+195 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-arm64 cache-miss
+196 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-s390x 174ms (cache revalidated)
+197 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-s390x set size:202310 disposed:false
+198 silly fetch manifest @esbuild/darwin-arm64@0.28.2
+199 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-arm64 cache-miss
+200 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fopenbsd-x64 138ms (cache revalidated)
+201 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenbsd-x64 set size:200576 disposed:false
+202 silly fetch manifest @esbuild/netbsd-arm64@0.28.2
+203 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fnetbsd-arm64 cache-miss
+204 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-arm64 172ms (cache revalidated)
+205 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-arm64 set size:201005 disposed:false
+206 silly fetch manifest @esbuild/android-arm64@0.28.2
+207 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-arm64 cache-miss
+208 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fdarwin-arm64 153ms (cache revalidated)
+209 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-arm64 set size:201471 disposed:false
+210 silly fetch manifest @esbuild/freebsd-arm64@0.28.2
+211 silly packumentCache full:https://registry.npmjs.org/@esbuild%2ffreebsd-arm64 cache-miss
+212 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fnetbsd-arm64 148ms (cache revalidated)
+213 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fnetbsd-arm64 set size:44308 disposed:false
+214 silly fetch manifest @esbuild/linux-loong64@0.28.2
+215 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-loong64 cache-miss
+216 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fandroid-arm64 119ms (cache revalidated)
+217 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-arm64 set size:204216 disposed:false
+218 silly fetch manifest @esbuild/linux-riscv64@0.28.2
+219 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-riscv64 cache-miss
+220 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-loong64 134ms (cache revalidated)
+221 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-loong64 set size:255749 disposed:false
+222 silly fetch manifest @esbuild/openbsd-arm64@0.28.2
+223 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenbsd-arm64 cache-miss
+224 http fetch GET 200 https://registry.npmjs.org/@esbuild%2ffreebsd-arm64 188ms (cache revalidated)
+225 silly packumentCache full:https://registry.npmjs.org/@esbuild%2ffreebsd-arm64 set size:202383 disposed:false
+226 silly fetch manifest @esbuild/linux-mips64el@0.28.2
+227 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-mips64el cache-miss
+228 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-riscv64 180ms (cache revalidated)
+229 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-riscv64 set size:202512 disposed:false
+230 silly fetch manifest @esbuild/openharmony-arm64@0.28.2
+231 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenharmony-arm64 cache-miss
+232 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fopenbsd-arm64 129ms (cache revalidated)
+233 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenbsd-arm64 set size:49642 disposed:false
+234 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-mips64el 154ms (cache revalidated)
+235 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-mips64el set size:204633 disposed:false
+236 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fopenharmony-arm64 186ms (cache revalidated)
+237 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenharmony-arm64 set size:33054 disposed:false
+238 silly placeDep ROOT @esbuild/aix-ppc64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+239 silly placeDep ROOT @esbuild/android-arm@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+240 silly placeDep ROOT @esbuild/android-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+241 silly placeDep ROOT @esbuild/android-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+242 silly placeDep ROOT @esbuild/darwin-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+243 silly placeDep ROOT @esbuild/darwin-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+244 silly placeDep ROOT @esbuild/freebsd-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+245 silly placeDep ROOT @esbuild/freebsd-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+246 silly placeDep ROOT @esbuild/linux-arm@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+247 silly placeDep ROOT @esbuild/linux-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+248 silly placeDep ROOT @esbuild/linux-ia32@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+249 silly placeDep ROOT @esbuild/linux-loong64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+250 silly placeDep ROOT @esbuild/linux-mips64el@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+251 silly placeDep ROOT @esbuild/linux-ppc64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+252 silly placeDep ROOT @esbuild/linux-riscv64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+253 silly placeDep ROOT @esbuild/linux-s390x@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+254 silly placeDep ROOT @esbuild/linux-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+255 silly placeDep ROOT @esbuild/netbsd-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+256 silly placeDep ROOT @esbuild/netbsd-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+257 silly placeDep ROOT @esbuild/openbsd-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+258 silly placeDep ROOT @esbuild/openbsd-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+259 silly placeDep ROOT @esbuild/openharmony-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+260 silly placeDep ROOT @esbuild/sunos-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+261 silly placeDep ROOT @esbuild/win32-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+262 silly placeDep ROOT @esbuild/win32-ia32@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+263 silly placeDep ROOT @esbuild/win32-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+264 silly reify moves {}
+265 silly audit bulk request {
+265 silly audit   '@anthropic-ai/claude-agent-sdk': [ '0.1.77' ],
+265 silly audit   zod: [ '4.6.7' ],
+265 silly audit   '@types/node': [ '25.9.12' ],
+265 silly audit   dotenv: [ '17.4.2' ],
+265 silly audit   tsx: [ '4.23.15' ],
+265 silly audit   typescript: [ '5.9.3' ],
+265 silly audit   '@img/sharp-darwin-arm64': [ '0.33.5' ],
+265 silly audit   '@img/sharp-darwin-x64': [ '0.33.5' ],
+265 silly audit   '@img/sharp-linux-arm': [ '0.33.5' ],
+265 silly audit   '@img/sharp-linux-arm64': [ '0.33.5' ],
+265 silly audit   '@img/sharp-linux-x64': [ '0.33.5' ],
+265 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.33.5' ],
+265 silly audit   '@img/sharp-linuxmusl-x64': [ '0.33.5' ],
+265 silly audit   '@img/sharp-win32-x64': [ '0.33.5' ],
+265 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.0.4' ],
+265 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.0.4' ],
+265 silly audit   '@img/sharp-libvips-linux-arm': [ '1.0.5' ],
+265 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.0.4' ],
+265 silly audit   '@img/sharp-libvips-linux-x64': [ '1.0.4' ],
+265 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.0.4' ],
+265 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.0.4' ],
+265 silly audit   'undici-types': [ '7.24.6' ],
+265 silly audit   esbuild: [ '0.28.2' ],
+265 silly audit   fsevents: [ '2.3.3' ],
+265 silly audit   '@esbuild/aix-ppc64': [ '0.28.2' ],
+265 silly audit   '@esbuild/android-arm': [ '0.28.2' ],
+265 silly audit   '@esbuild/android-arm64': [ '0.28.2' ],
+265 silly audit   '@esbuild/android-x64': [ '0.28.2' ],
+265 silly audit   '@esbuild/darwin-arm64': [ '0.28.2' ],
+265 silly audit   '@esbuild/darwin-x64': [ '0.28.2' ],
+265 silly audit   '@esbuild/freebsd-arm64': [ '0.28.2' ],
+265 silly audit   '@esbuild/freebsd-x64': [ '0.28.2' ],
+265 silly audit   '@esbuild/linux-arm': [ '0.28.2' ],
+265 silly audit   '@esbuild/linux-arm64': [ '0.28.2' ],
+265 silly audit   '@esbuild/linux-ia32': [ '0.28.2' ],
+265 silly audit   '@esbuild/linux-loong64': [ '0.28.2' ],
+265 silly audit   '@esbuild/linux-mips64el': [ '0.28.2' ],
+265 silly audit   '@esbuild/linux-ppc64': [ '0.28.2' ],
+265 silly audit   '@esbuild/linux-riscv64': [ '0.28.2' ],
+265 silly audit   '@esbuild/linux-s390x': [ '0.28.2' ],
+265 silly audit   '@esbuild/linux-x64': [ '0.28.2' ],
+265 silly audit   '@esbuild/netbsd-arm64': [ '0.28.2' ],
+265 silly audit   '@esbuild/netbsd-x64': [ '0.28.2' ],
+265 silly audit   '@esbuild/openbsd-arm64': [ '0.28.2' ],
+265 silly audit   '@esbuild/openbsd-x64': [ '0.28.2' ],
+265 silly audit   '@esbuild/openharmony-arm64': [ '0.28.2' ],
+265 silly audit   '@esbuild/sunos-x64': [ '0.28.2' ],
+265 silly audit   '@esbuild/win32-arm64': [ '0.28.2' ],
+265 silly audit   '@esbuild/win32-ia32': [ '0.28.2' ],
+265 silly audit   '@esbuild/win32-x64': [ '0.28.2' ]
+265 silly audit }
+266 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/win32-x64
+267 silly reify mark deleted [
+267 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/win32-x64'
+267 silly reify ]
+268 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/win32-ia32
+269 silly reify mark deleted [
+269 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/win32-ia32'
+269 silly reify ]
+270 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/win32-arm64
+271 silly reify mark deleted [
+271 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/win32-arm64'
+271 silly reify ]
+272 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/sunos-x64
+273 silly reify mark deleted [
+273 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/sunos-x64'
+273 silly reify ]
+274 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/openharmony-arm64
+275 silly reify mark deleted [
+275 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/openharmony-arm64'
+275 silly reify ]
+276 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/openbsd-x64
+277 silly reify mark deleted [
+277 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/openbsd-x64'
+277 silly reify ]
+278 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/openbsd-arm64
+279 silly reify mark deleted [
+279 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/openbsd-arm64'
+279 silly reify ]
+280 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/netbsd-x64
+281 silly reify mark deleted [
+281 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/netbsd-x64'
+281 silly reify ]
+282 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/netbsd-arm64
+283 silly reify mark deleted [
+283 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/netbsd-arm64'
+283 silly reify ]
+284 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-s390x
+285 silly reify mark deleted [
+285 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-s390x'
+285 silly reify ]
+286 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-riscv64
+287 silly reify mark deleted [
+287 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-riscv64'
+287 silly reify ]
+288 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-ppc64
+289 silly reify mark deleted [
+289 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-ppc64'
+289 silly reify ]
+290 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-mips64el
+291 silly reify mark deleted [
+291 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-mips64el'
+291 silly reify ]
+292 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-loong64
+293 silly reify mark deleted [
+293 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-loong64'
+293 silly reify ]
+294 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-ia32
+295 silly reify mark deleted [
+295 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-ia32'
+295 silly reify ]
+296 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-arm64
+297 silly reify mark deleted [
+297 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-arm64'
+297 silly reify ]
+298 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-arm
+299 silly reify mark deleted [
+299 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/linux-arm'
+299 silly reify ]
+300 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/freebsd-x64
+301 silly reify mark deleted [
+301 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/freebsd-x64'
+301 silly reify ]
+302 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/freebsd-arm64
+303 silly reify mark deleted [
+303 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/freebsd-arm64'
+303 silly reify ]
+304 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/darwin-x64
+305 silly reify mark deleted [
+305 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/darwin-x64'
+305 silly reify ]
+306 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/darwin-arm64
+307 silly reify mark deleted [
+307 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/darwin-arm64'
+307 silly reify ]
+308 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/android-x64
+309 silly reify mark deleted [
+309 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/android-x64'
+309 silly reify ]
+310 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/android-arm64
+311 silly reify mark deleted [
+311 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/android-arm64'
+311 silly reify ]
+312 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/android-arm
+313 silly reify mark deleted [
+313 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/android-arm'
+313 silly reify ]
+314 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/aix-ppc64
+315 silly reify mark deleted [
+315 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@esbuild/aix-ppc64'
+315 silly reify ]
+316 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/fsevents
+317 silly reify mark deleted [
+317 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/fsevents'
+317 silly reify ]
+318 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-libvips-linuxmusl-x64
+319 silly reify mark deleted [
+319 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-libvips-linuxmusl-x64'
+319 silly reify ]
+320 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-libvips-linuxmusl-arm64
+321 silly reify mark deleted [
+321 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-libvips-linuxmusl-arm64'
+321 silly reify ]
+322 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-libvips-linux-arm64
+323 silly reify mark deleted [
+323 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-libvips-linux-arm64'
+323 silly reify ]
+324 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-libvips-linux-arm
+325 silly reify mark deleted [
+325 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-libvips-linux-arm'
+325 silly reify ]
+326 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-libvips-darwin-x64
+327 silly reify mark deleted [
+327 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-libvips-darwin-x64'
+327 silly reify ]
+328 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-libvips-darwin-arm64
+329 silly reify mark deleted [
+329 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-libvips-darwin-arm64'
+329 silly reify ]
+330 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-win32-x64
+331 silly reify mark deleted [
+331 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-win32-x64'
+331 silly reify ]
+332 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-linuxmusl-x64
+333 silly reify mark deleted [
+333 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-linuxmusl-x64'
+333 silly reify ]
+334 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-linuxmusl-arm64
+335 silly reify mark deleted [
+335 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-linuxmusl-arm64'
+335 silly reify ]
+336 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-linux-arm64
+337 silly reify mark deleted [
+337 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-linux-arm64'
+337 silly reify ]
+338 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-linux-arm
+339 silly reify mark deleted [
+339 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-linux-arm'
+339 silly reify ]
+340 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-darwin-x64
+341 silly reify mark deleted [
+341 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-darwin-x64'
+341 silly reify ]
+342 verbose reify failed optional dependency /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-darwin-arm64
+343 silly reify mark deleted [
+343 silly reify   '/voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter/node_modules/@img/sharp-darwin-arm64'
+343 silly reify ]
+344 http cache @esbuild/linux-x64@https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.28.2.tgz 0ms (cache hit)
+345 http cache esbuild@https://registry.npmjs.org/esbuild/-/esbuild-0.28.2.tgz 0ms (cache hit)
+346 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.24.6.tgz 0ms (cache hit)
+347 http cache @img/sharp-libvips-linux-x64@https://registry.npmjs.org/@img/sharp-libvips-linux-x64/-/sharp-libvips-linux-x64-1.0.4.tgz 0ms (cache hit)
+348 http cache @img/sharp-linux-x64@https://registry.npmjs.org/@img/sharp-linux-x64/-/sharp-linux-x64-0.33.5.tgz 0ms (cache hit)
+349 http cache tsx@https://registry.npmjs.org/tsx/-/tsx-4.23.15.tgz 0ms (cache hit)
+350 http cache typescript@https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz 0ms (cache hit)
+351 http cache dotenv@https://registry.npmjs.org/dotenv/-/dotenv-17.4.2.tgz 0ms (cache hit)
+352 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.24.6.tgz. Extracting by manifest.
+353 silly tarball no local data for @img/sharp-libvips-linux-x64@https://registry.npmjs.org/@img/sharp-libvips-linux-x64/-/sharp-libvips-linux-x64-1.0.4.tgz. Extracting by manifest.
+354 silly tarball no local data for @img/sharp-linux-x64@https://registry.npmjs.org/@img/sharp-linux-x64/-/sharp-linux-x64-0.33.5.tgz. Extracting by manifest.
+355 http cache zod@https://registry.npmjs.org/zod/-/zod-4.6.7.tgz 0ms (cache hit)
+356 silly tarball no local data for typescript@https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz. Extracting by manifest.
+357 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-25.9.12.tgz 0ms (cache hit)
+358 silly tarball no local data for dotenv@https://registry.npmjs.org/dotenv/-/dotenv-17.4.2.tgz. Extracting by manifest.
+359 silly tarball no local data for zod@https://registry.npmjs.org/zod/-/zod-4.6.7.tgz. Extracting by manifest.
+360 http cache @anthropic-ai/claude-agent-sdk@https://registry.npmjs.org/@anthropic-ai/claude-agent-sdk/-/claude-agent-sdk-0.1.77.tgz 0ms (cache hit)
+361 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-25.9.12.tgz. Extracting by manifest.
+362 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 570ms
+363 silly audit report {}
+364 silly tarball no local data for @anthropic-ai/claude-agent-sdk@https://registry.npmjs.org/@anthropic-ai/claude-agent-sdk/-/claude-agent-sdk-0.1.77.tgz. Extracting by manifest.
+365 http fetch GET 200 https://registry.npmjs.org/@img/sharp-linux-x64/-/sharp-linux-x64-0.33.5.tgz 1442ms (cache miss)
+366 http fetch GET 200 https://registry.npmjs.org/dotenv/-/dotenv-17.4.2.tgz 2786ms (cache miss)
+367 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-7.24.6.tgz 2917ms (cache miss)
+368 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-25.9.12.tgz 7988ms (cache miss)
+369 http fetch GET 200 https://registry.npmjs.org/@img/sharp-libvips-linux-x64/-/sharp-libvips-linux-x64-1.0.4.tgz 10840ms (cache miss)
+370 http fetch GET 200 https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz 15867ms (cache miss)
+371 http fetch GET 200 https://registry.npmjs.org/@anthropic-ai/claude-agent-sdk/-/claude-agent-sdk-0.1.77.tgz 18429ms (cache miss)
+372 http fetch GET 200 https://registry.npmjs.org/zod/-/zod-4.6.7.tgz 24201ms (cache miss)
+373 info run esbuild@0.28.2 postinstall node_modules/esbuild node install.js
+374 info run esbuild@0.28.2 postinstall { code: 0, signal: null }
+375 silly ADD
+376 silly ADD
+377 silly ADD
+378 silly ADD
+379 silly ADD
+380 silly ADD
+381 silly ADD
+382 silly ADD
+383 silly ADD
+384 silly ADD node_modules/@esbuild/linux-x64
+385 silly ADD
+386 silly ADD
+387 silly ADD
+388 silly ADD
+389 silly ADD
+390 silly ADD
+391 silly ADD
+392 silly ADD
+393 silly ADD
+394 silly ADD
+395 silly ADD
+396 silly ADD
+397 silly ADD
+398 silly ADD
+399 silly ADD
+400 silly ADD
+401 silly ADD
+402 silly ADD node_modules/esbuild
+403 silly ADD node_modules/undici-types
+404 silly ADD
+405 silly ADD
+406 silly ADD node_modules/@img/sharp-libvips-linux-x64
+407 silly ADD
+408 silly ADD
+409 silly ADD
+410 silly ADD
+411 silly ADD
+412 silly ADD
+413 silly ADD
+414 silly ADD node_modules/@img/sharp-linux-x64
+415 silly ADD
+416 silly ADD
+417 silly ADD
+418 silly ADD
+419 silly ADD node_modules/typescript
+420 silly ADD node_modules/tsx
+421 silly ADD node_modules/dotenv
+422 silly ADD node_modules/@types/node
+423 silly ADD node_modules/zod
+424 silly ADD node_modules/@anthropic-ai/claude-agent-sdk
+425 verbose cwd /voc/work/py3.10-exercises/cd14715-claude-code-classroom/lesson-00-warm-up/exercise/starter
+426 verbose os Linux 4.19.0-gvisor
+427 verbose node v22.4.1
+428 verbose npm  v10.9.4
+429 verbose exit 0
+430 info ok
