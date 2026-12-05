@@ -1,3 +1,7 @@
+This evidence shows that control flow is driven by the model’s stop reason rather than a fixed linear script: `tool_use` continues the loop when external actions are needed, and `end_turn` stops the loop when the system has enough information to conclude safely. That design avoids the anti-pattern of either stopping too early before required tool work is done or continuing to loop after the task is already complete.
+The run summary also shows that the system can escalate ambiguous or higher-risk cases instead of overconfidently routing them, which is an important safety property for an intake workflow.
+
+
 # Run summary — 20261202_113338
 
 - Model: `claude-haiku-4-5-20251001`

@@ -1,3 +1,8 @@
+This evidence shows that control flow is driven by the model’s stop reason rather than a fixed linear script: `tool_use` continues the loop when external actions are needed, and `end_turn` stops the loop when the system has enough information to conclude safely. That design avoids the anti-pattern of either stopping too early before required tool work is done or continuing to loop after the task is already complete.
+The run summary also shows that the system can escalate ambiguous or higher-risk cases instead of overconfidently routing them, which is an important safety property for an intake workflow.
+
+
+
 (py313-venv) labsuser@vscode:~/py3.13-exercises-and-project/Build a Claims Intake Agent with a stop_reason-Driven Loop/exercises/03-dynamic-decomposition/solution$ pytest tests/ -v
 ============================================== test session starts ==============================================
 platform linux -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0

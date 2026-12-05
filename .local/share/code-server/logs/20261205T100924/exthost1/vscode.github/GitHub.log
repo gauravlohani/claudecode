@@ -1,0 +1,3 @@
+2026-12-05 10:09:38.063 [info] Log level: Info
+2026-12-05 10:10:33.502 [warning] [GitHubBranchProtectionProvider][updateRepositoryBranchProtection] Failed to update repository branch protection: No GitHub authentication session available.
+2026-12-05 10:12:06.203 [warning] [GitHubSourceControlHistoryItemDetailsProvider][_loadAssignableUsers] Failed to load assignable user(s) for gauravlohani/claudecode: Error: No GitHub authentication session available.

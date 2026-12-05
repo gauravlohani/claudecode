@@ -1,0 +1,14 @@
+2026-12-05 10:09:24.645 [info] 
+
+
+
+
+2026-12-05 10:09:24.645 [info] Extension host agent started.
+2026-12-05 10:09:29.158 [info] [172.16.5.65][507debc1][ManagementConnection] New connection established.
+2026-12-05 10:09:34.947 [info] [172.16.5.65][ed335c6c][ExtensionHostConnection] New connection established.
+2026-12-05 10:09:34.975 [info] [172.16.5.65][ed335c6c][ExtensionHostConnection] <72> Launched Extension Host Process.
+2026-12-05 10:20:56.564 [info] [172.16.5.65][507debc1][ManagementConnection] The client has reconnected.
+2026-12-05 10:39:57.206 [info] [172.16.5.65][507debc1][ManagementConnection] The client has reconnected.
+2026-12-05 10:39:58.663 [info] [172.16.5.65][ed335c6c][ExtensionHostConnection] The client has reconnected.
+2026-12-05 10:53:28.528 [info] [172.16.5.65][507debc1][ManagementConnection] The client has reconnected.
+2026-12-05 10:53:28.617 [info] [172.16.5.65][ed335c6c][ExtensionHostConnection] The client has reconnected.

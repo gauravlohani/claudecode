@@ -18,10 +18,11 @@ Replace each `→` with your answer. **Every answer cites at least one artifact 
 ### System 1 — Agentic loop
 
 1. **Loop control.** Quote the `stop_reason` sequence from one trace. Name the file and function that decides continue-vs-stop, and how.
-   → In my trace file `runs/20261202_125910/traces/claim_01_kitchen_fire.jsonl`, the `stop_reason` sequence is `tool_use` on turn 1 and `end_turn` on turn 2. That shows the loop continued after the model requested tools, then stopped once the model produced a final response without further tool calls. The same run directory also shows this claim finished in `2` turns in `runs/20261202_125910/summary.md`, which matches the trace. I still need to inspect the source code to name the exact file and function that implements the continue-vs-stop decision.
+   → The continue-vs-stop decision is implemented in `claims_intake/loop.py` in the `run()` function. That function checks the model response after each turn and reads `stop_reason` to decide what happens next. When the stop reason is `tool_use`, the loop executes the requested tool call(s) and continues to another turn. When the stop reason becomes `end_turn`, the loop stops and returns the final result instead of continuing unnecessarily.
 
 2. **Anti-pattern.** Name one anti-pattern `test_antipatterns.py` checks for. What would break in your run if the loop used it?
-   → The passing test suite confirms the anti-pattern checks are enforced: `tests/test_antipatterns.py ....` and overall `30 passed in 1.72s`. That tells me the project includes explicit tests against bad loop behavior, not just happy-path runs. To answer this fully, I need to inspect `tests/test_antipatterns.py` and identify one specific anti-pattern it guards against, then explain how that would have affected my run in `runs/20261202_125910`.
+   → One anti-pattern this loop avoids is using a fixed integer iteration cap as the real control mechanism. My trace evidence shows that the model may need several tool-driven turns before it has enough information to finish. For example, in the submitted auto-collision trace, the loop continues on `tool_use` for turns 1 through 3 and only terminates on `end_turn` at turn 4. If the system relied mainly on a hard turn limit, it could stop before the needed policy lookup and fact-recording work was complete, which would make the routing or escalation decision less reliable.
+
 
 3. **Tool design.** Pick two tools with overlapping inputs. How do the descriptions prevent misrouting? What did a structured tool error let the agent do that a generic string would not?
    → My run shows the agent handled multiple claims with different outcomes in the same batch, including routed and escalated outcomes, for example `claim_02_stolen_bike → outcome=routed` and `claim_06_low_confidence_escalation → outcome=escalated` in `runs/20261202_125910/summary.md`. That suggests the tool layer gave the loop enough structure to recover or branch instead of collapsing on the first mismatch. To answer this well, I still need to inspect the tool definitions and one trace so I can point to two overlapping tools and explain how a structured tool error supported recovery better than a plain string error would.
@@ -43,14 +44,8 @@ Replace each `→` with your answer. **Every answer cites at least one artifact 
 ### System 3 — Claude Code config
 
 8. **Path-scoped rules.** Quote the glob frontmatter from one rule file. Why is it better than a directory-level CLAUDE.md for cross-cutting conventions?
-   → In `.claude/rules/api.md`, the frontmatter is:
+A glob-scoped rule is better here because the convention needs to activate for matching files wherever they appear in the monorepo, not only inside one directory subtree. A directory-level `CLAUDE.md` is useful for narrow local conventions, but path-based rules are a better fit for cross-cutting concerns like React files, API handlers, or tests spread across the repository.
 
-   ```md
-   ---
-   description: Conventions for Node.js API handlers
-   paths:
-     - "src/api/**/*"
-   ---
 
 9. **Forked skill.** Quote the `context: fork` and `allowed-tools` lines. What does running forked + read-only buy you? What breaks without it?
    → The `deploy-check` skill declares `context: fork` and a read-only `allowed-tools` list limited to `Read`, `Grep`, `Glob`, and inspection-only git/GitHub commands such as `Bash(git status:*)` and `Bash(gh pr checks:*)`. Running it this way keeps the heavy discovery work in a sub-agent and returns only a compact pass/fail summary to the parent session. That improves signal-to-noise and reduces risk. Without the fork, the main session would be cluttered with raw status and diff output; without the read-only restriction, the check would no longer be safely observational and could accidentally change files or trigger actions during what should be a validation step.
@@ -62,13 +57,15 @@ Replace each `→` with your answer. **Every answer cites at least one artifact 
 ### System 4 — Orchestration
 
 11. **Push work down.** Defects the SQL query returned vs warm-tier total. Name the indexed query. Why does the model never see the full history?
-    → 
+    → The system pushes the broad filtering work down into the database by using the indexed query that fetches only defects newer than the run’s `--since` timestamp for the current shift. That means the SQL layer returns just the small relevant slice for this run, while the warm tier retains the larger accumulated defect history outside the model’s active context. The model never sees the full history because the design keeps context bounded on purpose: SQL pre-filters the candidate set, warm storage holds the longer-lived record, and hot state carries only the compact working summary needed for the current shift.
+
 
 12. **Crash recovery.** The resume-vs-fresh decision and its staleness threshold (`recovery.py`). Why is a fresh start with an injected summary sometimes more reliable than resuming?
     → The staleness threshold is 30 minutes (STALE_RESUME_THRESHOLD_MINUTES = 30). The system resumes only if there’s an incomplete manifest and the last recorded step is within 30 minutes; otherwise it starts fresh. A fresh start with an injected summary is sometimes more reliable because an older partial run may have stale assumptions, half-finished reasoning, or outdated working context, while a compact summary preserves the durable findings without dragging forward brittle intermediate state.
 
 13. **Small state.** Byte size of your `hot_state.json`. Why does the budget matter for a system run once per shift, indefinitely?
-    → The staleness threshold is 30 minutes (STALE_RESUME_THRESHOLD_MINUTES = 30). The system resumes only if there’s an incomplete manifest and the last recorded step is within 30 minutes; otherwise it starts fresh. A fresh start with an injected summary is sometimes more reliable because an older partial run may have stale assumptions, half-finished reasoning, or outdated working context, while a compact summary preserves the durable findings without dragging forward brittle intermediate state.
+    → In my rerun, hot_state.json was 643 bytes (`wc -c data/hot_state.json` → 643). That supports the design goal of keeping hot state compact: the orchestrator preserves only the small cross-session state it needs for recovery and continuity, while fuller history lives elsewhere. Keeping the live state bounded makes repeated shift runs cheaper, easier to recover, and more predictable over time.
+
 
 ## Part 2 — Synthesis
 
@@ -84,9 +81,8 @@ This is the harness layer because it shows the context-management machinery wrap
 This is the orchestration layer because it governs system-level execution across runs: whether to resume or start fresh, based on manifest state and the 30-minute staleness threshold. That’s broader than a single prompt or context window — it coordinates the workflow over time.
 
 15. **Deterministic vs prompt.** Cite one behavior guaranteed in code (terminal tool, read-only allowlist, atomic write, byte budget) and one guided by prompt. When is each right?
-    → A deterministic behavior is the read-only tool restriction in Build a Multi-Shift Quality Monitoring System with Claude Orchestration/.../.claude/skills/deploy-check/SKILL.md, where allowed-tools explicitly limits what the skill can do. That kind of rule is right when failure would be costly or unsafe — permissions, file writes, deploy actions, or other constraints the model should not be trusted to “remember.”
+    → One behavior guaranteed in code/config is the read-only tool allowlist for the `deploy-check` skill, which prevents the forked investigation from modifying files, deploying, or running migrations. A behavior guided by prompt is how the model inspects the repository and decides which findings to include in its structured pass/fail summary. Deterministic controls are right when the system needs a hard boundary that must not be crossed, while prompt guidance is right when the model needs flexibility to interpret evidence and explain it clearly inside that boundary.
 
-A prompt-guided behavior is the stop-when-done loop behavior evidenced in Build a Claims Intake Agent with a stop_reason-Driven Loop/.../runs/20261202_125910/traces/claim_01_kitchen_fire.jsonl, where the model decides whether to request another tool or end the turn. That is right when the task needs judgment and adaptation — deciding what information is still missing, whether another tool call is useful, or when enough has been gathered to respond.
 
 16. **Context, two faces.** Compare context management in System 2 (intra-session) and System 4 (cross-session) with cited numbers from both. Same principle, different mechanism — how?
     → Same principle: keep only the information that still matters, in the smallest reliable form — but the mechanism differs because one works within a single run and the other works across runs.
