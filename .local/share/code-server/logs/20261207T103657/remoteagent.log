@@ -1,0 +1,9 @@
+2026-12-07 10:36:57.357 [info] 
+
+
+
+
+2026-12-07 10:36:57.357 [info] Extension host agent started.
+2026-12-07 10:37:03.394 [info] [172.16.4.1][39c0496e][ManagementConnection] New connection established.
+2026-12-07 10:37:12.607 [info] [172.16.4.1][b2a9b9f9][ExtensionHostConnection] New connection established.
+2026-12-07 10:37:12.733 [info] [172.16.4.1][b2a9b9f9][ExtensionHostConnection] <58> Launched Extension Host Process.

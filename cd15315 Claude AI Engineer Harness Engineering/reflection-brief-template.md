@@ -18,12 +18,7 @@ Replace each `→` with your answer. **Every answer cites at least one artifact 
 ### System 1 — Agentic loop
 
 1. **Loop control.** Quote the `stop_reason` sequence from one trace. Name the file and function that decides continue-vs-stop, and how.
-   → The continue-vs-stop decision is implemented in `claims_intake/loop.py` in the `run()` function. That function checks the model response after each turn and reads `stop_reason` to decide what happens next. When the stop reason is `tool_use`, the loop executes the requested tool call(s) and continues to another turn. When the stop reason becomes `end_turn`, the loop stops and returns the final result instead of continuing unnecessarily.
-
-   The loop is implemented in claims_intake/loop.py inside run(...).
-Its contract is stated twice: in the module docstring and the function docstring.
-It continues only on stop_reason == "tool_use", returns only on stop_reason == "end_turn", and raises UnexpectedStopReason for any other value.
-The file also explicitly says control flow is not driven by assistant text and there is no fixed iteration cap; instead, Budget is the safety mechanism.
+   → From the submitted trace file claim_05_auto_collision.jsonl in run 20261202_113338, the stop_reason sequence is tool_use → tool_use → tool_use → end_turn. This shows that claim_05 does not need clarification: the model first gathers and records facts, then commits classification and severity, then calls the terminal routing tool, and only after that ends the turn.
 
 2. **Anti-pattern.** Name one anti-pattern `test_antipatterns.py` checks for. What would break in your run if the loop used it?
    → One anti-pattern this loop avoids is using a fixed integer iteration cap as the real control mechanism. My trace evidence shows that the model may need several tool-driven turns before it has enough information to finish. For example, in the submitted auto-collision trace, the loop continues on `tool_use` for turns 1 through 3 and only terminates on `end_turn` at turn 4. If the system relied mainly on a hard turn limit, it could stop before the needed policy lookup and fact-recording work was complete, which would make the routing or escalation decision less reliable.
@@ -83,7 +78,9 @@ This is stronger than relying only on a directory-level CLAUDE.md because it app
 *Graded on connecting two or more systems. Cite a named file/artifact from each.*
 
 14. **Three layers.** Point to a file/artifact for each layer and justify.
-    → My submitted System 4 evidence supports the orchestration pattern through the persisted state artifacts rather than internal source files. The evidence folder includes hot_state.json, which stayed small at 643 bytes, and shift_scratchpad.jsonl, which records appended shift-level results outside the model context. Together, these artifacts support the design claim that the orchestrator keeps hot state compact and persists longer-lived details externally, so each shift can run as a fresh session without carrying a large prompt history.
+    → Model layer: claim_05_auto_collision.jsonl belongs to the Model layer because it records the turn-by-turn tool-calling behavior and the model’s stopping decisions during one claim run. 
+    Harness layer: summary.md belongs to the Harness layer because it aggregates run-level results such as per-claim turns and costs across the session, showing the control structure around individual model interactions. 
+    Orchestration layer: hot_state.json belongs to the Orchestration layer because it stores the compact persisted working state carried between operational runs rather than the contents of a single model exchange
 
 15. **Deterministic vs prompt.** Cite one behavior guaranteed in code (terminal tool, read-only allowlist, atomic write, byte budget) and one guided by prompt. When is each right?
     → One behavior guaranteed in code/config is the read-only tool allowlist for the `deploy-check` skill, which prevents the forked investigation from modifying files, deploying, or running migrations. A behavior guided by prompt is how the model inspects the repository and decides which findings to include in its structured pass/fail summary. Deterministic controls are right when the system needs a hard boundary that must not be crossed, while prompt guidance is right when the model needs flexibility to interpret evidence and explain it clearly inside that boundary.
