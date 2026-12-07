@@ -1,0 +1,13 @@
+2026-12-07 07:11:15.341 [info] semantic_tokens_range file:///voc/work/py3.13-exercises-and-project/Build%20a%20Claims%20Intake%20Agent%20with%20a%20stop_reason-Driven%20Loop/exercises/03-dynamic-decomposition/solution/claims_intake/tools.py 0:0-30:5
+2026-12-07 07:11:15.449 [info] semantic_tokens_full file:///voc/work/py3.13-exercises-and-project/Build%20a%20Claims%20Intake%20Agent%20with%20a%20stop_reason-Driven%20Loop/exercises/03-dynamic-decomposition/solution/claims_intake/tools.py 
+2026-12-07 07:11:48.324 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "4"
+
+2026-12-07 07:11:48.326 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "5"
+
+2026-12-07 07:11:48.665 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "4": _pickle.UnpicklingError: invalid load key, '`'.
+NoneType: None
+
+2026-12-07 07:11:48.667 [info] [Error - 7:11:48 AM] Request textDocument/semanticTokens/range failed.
+2026-12-07 07:11:48.672 [info]   Message: _pickle.UnpicklingError: invalid load key, '`'.
+  Code: -32603 
+[object Object]

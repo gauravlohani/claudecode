@@ -12,3 +12,4 @@
 2026-12-05 10:39:58.663 [info] [172.16.5.65][ed335c6c][ExtensionHostConnection] The client has reconnected.
 2026-12-05 10:53:28.528 [info] [172.16.5.65][507debc1][ManagementConnection] The client has reconnected.
 2026-12-05 10:53:28.617 [info] [172.16.5.65][ed335c6c][ExtensionHostConnection] The client has reconnected.
+2026-12-05 11:33:17.447 [info] [172.16.5.65][507debc1][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
